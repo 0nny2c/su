@@ -1,0 +1,2108 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+</head>
+<body>
+<style>
+    html, body{padding: 0; margin: 0;}
+    * {box-sizing: border-box;}
+    #cclog_ccf .ccl_inWrap {font-size: 15px; letter-spacing: -.5px; color: #ffffff;}
+
+    #cclog_ccf .ccl_inWrap .ccl_tab {width: 100%; background: #27262C; position: relative;}
+    #cclog_ccf .ccl_inWrap .ccl_tab.ccl_main:before {background: none;}
+    #cclog_ccf .ccl_inWrap .ccl_tab.ccl_main{background: #1f1e22;}
+    #cclog_ccf .ccl_inWrap .ccl_tabtitle {margin: 0; color: #bcbcc1; background: #474952; position: absolute; top: 10px; right: 10px; border-radius: 5px; padding: 5px; font-weight: 200}
+
+    #cclog_ccf .ccl_inWrap .ccl_player {display: flex; overflow: hidden; padding: 20px 0px 20px 20px; border-bottom: 1px solid rgba(255,255,255,0.08)}
+    #cclog_ccf .ccl_inWrap .ccl_infoWrap .ccl_imgWrap {overflow: hidden; width: 40px; height: 40px; background-color: rgba(0, 0, 0, 0.31); float: left; border-radius: 5px; }
+    #cclog_ccf .ccl_inWrap .ccl_infoWrap .ccl_imgWrap img {width: 40px; height: auto;}
+    #cclog_ccf .ccl_inWrap .ccl_infoWrap .ccl_imgWrap:not(:has(img)) {opacity: 0;}
+    #cclog_ccf .ccl_inWrap .ccl_textWrap {float: left; line-height: 1.6; margin-left: 20px; margin-right: 20px;}
+    #cclog_ccf .ccl_inWrap .ccl_textWrap .ccl_Uname {margin: 0; font-weight: 800;}
+    #cclog_ccf .ccl_inWrap .ccl_textWrap .ccl_Utext {margin: 0; font-weight: 400; color: #59595D}
+    #cclog_ccf .ccl_inWrap .ccl_tab.ccl_main .ccl_textWrap .ccl_Utext {color: #ffffff;}
+
+    #cclog_ccf .ccl_inWrap .ccl_player.system {padding: 0px; border-color: #313033 !important; background: #33313b; text-align: center; justify-content: center}
+    #cclog_ccf .ccl_inWrap .ccl_player.system .ccl_infoWrap {display: none;}
+    #cclog_ccf .ccl_inWrap .ccl_player.system .ccl_textWrap {margin-left: 0; padding: 10px 20px}
+    #cclog_ccf .ccl_inWrap .ccl_player.system .ccl_textWrap .ccl_Uname {color: #858296; font-size:0.86em; letter-spacing: 1px; padding: 3px 8px; border-radius: 15px; background: #000000}
+    #cclog_ccf .ccl_inWrap .ccl_player.system .ccl_textWrap .ccl_Utext {margin-top: 5px; color: #908e9a; letter-spacing: -1px}
+
+    #cclog_ccf .ccl_inWrap .ccl_main .ccl_player.narrator {padding: 0px; text-align: center; justify-content: center;}
+    #cclog_ccf .ccl_inWrap .ccl_main .ccl_player.narrator .ccl_infoWrap {display: none;}
+    #cclog_ccf .ccl_inWrap .ccl_main .ccl_player.narrator .ccl_textWrap {margin-left: 0; padding: 10px 20px}
+    #cclog_ccf .ccl_inWrap .ccl_main .ccl_player.narrator .ccl_textWrap .ccl_Uname {display: none;}
+    #cclog_ccf .ccl_inWrap .ccl_main .ccl_player.narrator .ccl_textWrap .ccl_Utext {margin-top: 5px; letter-spacing: -1px}
+
+</style>
+<div class="cclog_wrap" id="cclog_ccf">
+    <div class="ccl_inWrap">
+        <div class="ccl_tab ccl_main">
+            <p class="ccl_tabtitle">메인</p>
+            <div class="ccl_player p002">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #f2a9ce">✦</p>
+                    <p class="ccl_Utext">「 애정은 병열 」</p>
+                </div>
+            </div>
+            <div class="ccl_player p007">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #f2a9ce">CAST</p>
+                    <p class="ccl_Utext">치하루<br>키츠네</p>
+                </div>
+            </div>
+            <div class="ccl_player p008">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #f2a9ce">DATE</p>
+                    <p class="ccl_Utext">2026. 10. 09</p>
+                </div>
+            </div>
+            <div class="ccl_player p000">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/d7f3c9174762904c2fd1fa0ea0634a10b74c00d41353cffee81fa0a85c9b9f56?t=1791519994502"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #888888">▼</p>
+                    <p class="ccl_Utext">어느덧 계절이 바뀌는 시기가 되었습니다.<br>하루가 다르게 기온이 달라지기 때문에 해야 할 일도 늘어나는 때입니다.<br>한마디로, 그렇습니다. 정말이지 감기에 걸리기 좋은 시기입니다.<br>아무리 날이 춥다지만, 오늘은 치하루와 만나서 데이트를 하기로 했었죠.<br>치장하는 데에 시간이 꽤 걸리다 보니 슬슬 준비해야 할 때인 거 같은데...<br>치하루는 아직 일어나지 않은 걸까요?<br>매번 일어났다고 꼬박꼬박 연락을 보냈던 이치곤 오늘따라 감감무소식이네요.</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">별일이네. (늦잠이라도 자나.)<br>(⋯⋯나만큼은 아니어도 치하루 역시 꾸미는 데 시간이 꽤 걸릴 텐데.)<br>(슬슬 깨울까. 옷장 문 열면서 전화 걸었다.)</p>
+                </div>
+            </div>
+            <div class="ccl_player p000">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/d7f3c9174762904c2fd1fa0ea0634a10b74c00d41353cffee81fa0a85c9b9f56?t=1791519994502"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #888888">▼</p>
+                    <p class="ccl_Utext">평소와 달리 전화음이 꽤 오래 갑니다.<br>무음으로 설정하고 잤나? 싶을 즈음에 전화를 받긴 받았는데...</p>
+                </div>
+            </div>
+            <div class="ccl_player p004">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/7f29841f3f2d5cf40ddf927093eaa233ccd10ca142e8cf87192c48b03160c75f?t=1791471461995"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #ff9eb6">치하루</p>
+                    <p class="ccl_Utext">여보세요&#183;&#183;&#183;&#183;&#183;&#183;.</p>
+                </div>
+            </div>
+            <div class="ccl_player p000">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/d7f3c9174762904c2fd1fa0ea0634a10b74c00d41353cffee81fa0a85c9b9f56?t=1791519994502"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #888888">▼</p>
+                    <p class="ccl_Utext">목소리가 살짝 가라앉은 듯 하네요.</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">(조용히 웃는다.) 여보세요.<br>자고 있었어? 웬일로 연락을 안 하길래.</p>
+                </div>
+            </div>
+            <div class="ccl_player p004">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/7f29841f3f2d5cf40ddf927093eaa233ccd10ca142e8cf87192c48b03160c75f?t=1791471461995"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #ff9eb6">치하루</p>
+                    <p class="ccl_Utext">(연신 기침 소리 작게 낸다.) 으응, 깜빡하고 졸았나 봐&#183;&#183;&#183;&#183;&#183;&#183;.</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">(눈 깜빡.)<br>어디 아프니? 그러고 보니 목소리가 안 좋은데.</p>
+                </div>
+            </div>
+            <div class="ccl_player p004">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/7f29841f3f2d5cf40ddf927093eaa233ccd10ca142e8cf87192c48b03160c75f?t=1791471461995"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #ff9eb6">치하루</p>
+                    <p class="ccl_Utext">아침이라 그런 거 아닐&#183;&#183;&#183;&#183;&#183;&#183;.</p>
+                </div>
+            </div>
+            <div class="ccl_player p000">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/d7f3c9174762904c2fd1fa0ea0634a10b74c00d41353cffee81fa0a85c9b9f56?t=1791519994502"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #888888">▼</p>
+                    <p class="ccl_Utext">그런 것치곤 말이 끝나기도 전에 기침을 연신 해댑니다.</p>
+                </div>
+            </div>
+            <div class="ccl_player p004">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/7f29841f3f2d5cf40ddf927093eaa233ccd10ca142e8cf87192c48b03160c75f?t=1791471461995"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #ff9eb6">치하루</p>
+                    <p class="ccl_Utext">&#183;&#183;&#183;&#183;&#183;&#183;.<br>아닌가, 나 아픈 거 같아아&#183;&#183;&#183;&#183;&#183;&#183;.</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">아픈 것 같아, 는 뭐람. 바보구나.<br>(최근에 감기에 들만한 일이 있었던가?) 오늘은 쉴래? 아니면 내가⋯⋯.<br>(⋯⋯보러 갈까, 라고 하기에는 저 집에 내가 그리 좋은 인상이 아닌 걸 안다.)</p>
+                </div>
+            </div>
+            <div class="ccl_player p004">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/7f29841f3f2d5cf40ddf927093eaa233ccd10ca142e8cf87192c48b03160c75f?t=1791471461995"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #ff9eb6">치하루</p>
+                    <p class="ccl_Utext">(근래에 창문 닫고 자는 걸 깜빡하긴 했다.) &#183;&#183;&#183;오지 마! 감기 옮아&#183;&#183;&#183;!<br>그리고 나, 몰골도 지금 말이 아니고&#183;&#183;&#183; 막&#183;&#183;&#183; 막 남자친구한테 보여줄 상태도 아니고&#183;&#183;&#183;. (아파도 객관적인 판단할 정신머리는 있다.)<br>아빠가 죽이랑 이것저것 놓고 가긴 했으니까, 좀 쉬면 괜찮을 거니까&#183;&#183;&#183;.<br>&#183;&#183;&#183;무슨 말인지 알아들었지!</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">⋯⋯응? 지금 혼자 있어?<br>⋯⋯⋯⋯⋯.<br>그래, 알아들었어.<br>금방 갈 테니까? (분명 고의다.)</p>
+                </div>
+            </div>
+            <div class="ccl_player p004">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/7f29841f3f2d5cf40ddf927093eaa233ccd10ca142e8cf87192c48b03160c75f?t=1791471461995"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #ff9eb6">치하루</p>
+                    <p class="ccl_Utext">응, 아빠가 일 때문에 오늘은 자리를 못 비운다고&#183;&#183;&#183;&#183;&#183;&#183;.<br>&#183;&#183;&#183;&#183;&#183;&#183;&#183;&#183;&#183;&#183;&#183;&#183;.<br>&#183;&#183;&#183;&#183;&#183;&#183;&#183;&#183;&#183;&#183;&#183;&#183;?<br>아니, 오지 말래도&#183;&#183;&#183;! 뭘 금방 와&#183;&#183;&#183;!<br>너 일부러 그러는 거지&#183;&#183;&#183;!</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">무슨 말인지 모르겠네. (치하루에게는 안 보이겠지만, &#39;그래서?&#39; 같은 웃음을 짓고 있다.)<br>아픈데 혼자 있으면 서럽잖아. 그런 의미였는데⋯⋯.<br>일부러라니. 속상하게.</p>
+                </div>
+            </div>
+            <div class="ccl_player p004">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/7f29841f3f2d5cf40ddf927093eaa233ccd10ca142e8cf87192c48b03160c75f?t=1791471461995"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #ff9eb6">치하루</p>
+                    <p class="ccl_Utext">(안 보이겠지만 &#39;날이 갈수록 뻔뻔해지는구나&#183;&#183;&#183;&#39; 싶은 표정이다.)<br>아니, 아무리 서러워도 남자친구한테 보일 몰골은 아니라고&#183;&#183;&#183;!<br>그리고 속&#183;&#183;&#183;속상&#183;&#183;&#183;&#183;&#183;&#183;.<br>&#183;&#183;&#183;&#183;&#183;&#183;.<br>속상해&#183;&#183;&#183;&#183;&#183;&#183;?</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">흐음⋯⋯.<br>그래, 속상해. (재밌다.)<br>아무튼 금방 갈게. 이것저것 두고 가셨다고는 하지만 뭐라도 사들고⋯.<br>몰골이 말이 아니라느니, 보이고 싶지 않다느니⋯ 괜한 소리는 말고. 그것보다도 혼자 있는 게 더 걱정되니까.<br>아니면 언제나 예쁘다고 해 줄까?</p>
+                </div>
+            </div>
+            <div class="ccl_player p004">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/7f29841f3f2d5cf40ddf927093eaa233ccd10ca142e8cf87192c48b03160c75f?t=1791471461995"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #ff9eb6">치하루</p>
+                    <p class="ccl_Utext">사들고 올 필요는 없는데, 집에 있을 건 다 있어서&#183;&#183;&#183;.<br>그리고 이건 괜한 소리가 아니라아&#183;&#183;&#183; 그냥 사람이라면 누구나 갖는 심리고&#183;&#183;&#183;. (끄응, 앓는 소리 내는 와중에도 기분은 좋다.)<br>(그리고 잇따른 말에는.) &#183;&#183;&#183;&#183;&#183;&#183;.<br>&#183;&#183;&#183;&#183;&#183;&#183;됐거든!<br>이상한 소리 말고 올 거면 빨리 오기나 해, 바보야&#183;&#183;&#183;&#183;&#183;&#183;!</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">(기뻤으면서. 작게 키득거리며 알겠다는 대답과 함께 전화 끊는다.)<br>냉장고에 하후리가 만들어둔 유자청이 있었던 것 같은데⋯. (적당히 챙겨 입고 집을 나선다.)</p>
+                </div>
+            </div>
+            <div class="ccl_player p000">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/d7f3c9174762904c2fd1fa0ea0634a10b74c00d41353cffee81fa0a85c9b9f56?t=1791519994502"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #888888">▼</p>
+                    <p class="ccl_Utext">확실히, 혼자 아플때는 이래저래 불편한 점이 많겠죠.<br>아무리 치하루가 집안일에 능숙한 편이라고 해도, 아플 때엔 움직이기도 힘들 테고...<br>날씨가 쌀쌀하니 겉옷도 단단히 챙겨 입고서, 집 밖으로 나서봅니다.<br>뭔가 사들고 올 필요는 없다고 했음에도 굳이 상비약 몇 개를 구비하기 위해 약국까지 들리면서요.</p>
+                </div>
+            </div>
+            <div class="ccl_player p001">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/shared/6aac23e023e126d53e1adaa6cd13a030d1d2d57d1d3167f7a0201e19c3a5c999.png"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #f68ea7">▽</p>
+                    <p class="ccl_Utext">&lt;듣기&gt; 판정</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">CC&lt;=70 듣기 (1D100&lt;=70) 보너스, 페널티 주사위[0] ＞ 42 ＞ 42 ＞ 보통 성공</p>
+                </div>
+            </div>
+            <div class="ccl_player p000">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/d7f3c9174762904c2fd1fa0ea0634a10b74c00d41353cffee81fa0a85c9b9f56?t=1791519994502"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #888888">▼</p>
+                    <p class="ccl_Utext">지나가는 시민들이 최근 감기가 유행하는 것 같다, 신종 바이러스가 나타났다고 한다...<br>뉴스에서 이런저런 특보들이 나고 있단 이야기를 하고 있네요.<br>옮지는 않는다니 다행이지만요. 근데 바이러스가 그럴 수 있나?</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">(환절기라 그런가, 따위의 생각을 하고 있다가⋯⋯.)<br>⋯⋯흠.<br>(뭐, 일단은 옮지 않는다니 그걸로 되었다. 치하루가 삐약거리면 내세울 핑계가 하나 늘었으니까.)</p>
+                </div>
+            </div>
+            <div class="ccl_player p000">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/d7f3c9174762904c2fd1fa0ea0634a10b74c00d41353cffee81fa0a85c9b9f56?t=1791519994502"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #888888">▼</p>
+                    <p class="ccl_Utext">뭔 되도 않는 생각을 하는 것 같은데?<br>여튼, 느긋하게 걸음을 옮기다 보면 어느새 치하루의 집에 도착했습니다.<br>치하루가 전에 비밀번호를 알려주긴 했었는데...<br>예의상 노크는 하나요? 아니면 그냥 뻔뻔하게 열고 들어가나요.</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">(누군가에게 죄송해야 할 것 같은 기분이 든다.)<br>(그래도 갑자기 들어가면 놀랄 테니까. 세 번 노크하고 비밀번호 입력한다.)<br>나 왔어~⋯.</p>
+                </div>
+            </div>
+            <div class="ccl_player p000">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/d7f3c9174762904c2fd1fa0ea0634a10b74c00d41353cffee81fa0a85c9b9f56?t=1791519994502"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #888888">▼</p>
+                    <p class="ccl_Utext">비밀번호를 입력하고, 문을 열자 곧바로 치하루가 느릿하게 나옵니다.<br>근데 걸치고 있는 옷이 상당히 익숙하네요...</p>
+                </div>
+            </div>
+            <div class="ccl_player p004">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/7f29841f3f2d5cf40ddf927093eaa233ccd10ca142e8cf87192c48b03160c75f?t=1791471461995"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #ff9eb6">치하루</p>
+                    <p class="ccl_Utext">뭐야, 생각보다 빨리 왔네&#183;&#183;&#183;&#183;&#183;&#183;.</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">꾸미는 데 한 시간씩 쓰지 않았으니까.<br>그보다⋯ 그거. (가디건을 향해 눈짓한다.)<br>(저번에 왔을 때 두고 갔던 거다. 정확히는 챙겨 가려다가 치하루가 졸고 있길래 그냥 덮어주고 나온 거지만.)</p>
+                </div>
+            </div>
+            <div class="ccl_player p004">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/7f29841f3f2d5cf40ddf927093eaa233ccd10ca142e8cf87192c48b03160c75f?t=1791471461995"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #ff9eb6">치하루</p>
+                    <p class="ccl_Utext">응? 아&#183;&#183;&#183;.<br>&#183;&#183;&#183;아니, 뭐라도 걸치고 있긴 해야 할 것 같은데&#183;&#183;&#183; 눈에 보이는 게 이거길래&#183;&#183;&#183;.<br>&#183;&#183;&#183;도, 돌려줄까&#183;&#183;&#183;?</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">⋯⋯⋯.<br>아니, 돌려줄 필요는 없고⋯. 마음에 들었나 싶어서.<br>그래도 역시 가디건 주인 직접 보는 편이 더 좋지?</p>
+                </div>
+            </div>
+            <div class="ccl_player p004">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/7f29841f3f2d5cf40ddf927093eaa233ccd10ca142e8cf87192c48b03160c75f?t=1791471461995"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #ff9eb6">치하루</p>
+                    <p class="ccl_Utext">(눈 데굴, 굴린다.) &#183;&#183;&#183;&#183;&#183;&#183;.<br>들&#183;&#183;&#183;기야 했지. 애당초 애인 옷 싫어할 사람이 세상에 몇이나 된다고&#183;&#183;&#183;.<br>&#183;&#183;&#183;보는 편이 훨씬 더 좋긴 한데, 미리 말해두지만 오늘은 접촉 금지야&#183;&#183;&#183;!</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">계속 가지고 있어도 상관 없어.<br>(그 뒤로 이어진 말은 깔끔하게 무시하고 이마에 손 얹는다.) 많이 뜨겁네⋯.<br>아픈 애가 왜 현관까지 나왔담. 들어가서 누워. 맞아주지 않아도 괜찮으니까.</p>
+                </div>
+            </div>
+            <div class="ccl_player p004">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/7f29841f3f2d5cf40ddf927093eaa233ccd10ca142e8cf87192c48b03160c75f?t=1791471461995"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #ff9eb6">치하루</p>
+                    <p class="ccl_Utext">&#183;&#183;&#183;그래? 그럼 계속 갖&#183;&#183;&#183;. (뜨음, 잠깐 간극.)<br>(아파서 그런지 상황 파악도 한 발 늦다. 뒤늦게 뒷걸음질 쳤다.) 아, 아니&#183;&#183;&#183;!<br>접촉 금지라고, 금지&#183;&#183;&#183;!<br>은근슬쩍 말도 돌리고&#183;&#183;&#183;! 내 말 듣고 있긴 한 거야&#183;&#183;&#183;?!</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">그럼, 듣고 있어. (과연?)<br>오는 길에 사람들이 얘기하는 걸 들었거든. 바이러스긴 한데, 전염성은 없다고⋯⋯. (신빙성이 있는지는 모르겠지만, 그런 건 키츠네한테 별로 안 중요하다.)<br>그리고 접촉을 안 하면 병간호를 어떻게 하니.<br>손님 문전박대하지 말고 들여보내 줘?</p>
+                </div>
+            </div>
+            <div class="ccl_player p004">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/7f29841f3f2d5cf40ddf927093eaa233ccd10ca142e8cf87192c48b03160c75f?t=1791471461995"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #ff9eb6">치하루</p>
+                    <p class="ccl_Utext">안 듣고 있잖아&#183;&#183;&#183;! (내가 널 원투데이 보니.)<br>애당초 전염성 없는 바이러스가 세상에 어디 있는데&#183;&#183;&#183;!<br>지나가는 사람들 말을 믿어, 아니면 내 말을 믿어&#183;&#183;&#183;!? (나 아빠 닮아서 의료 80이다, 말 잘해라.)</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">음~.<br>당연히 널 믿지. 그런데⋯⋯.<br>아픈 사람은 발언권 없어.</p>
+                </div>
+            </div>
+            <div class="ccl_player p004">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/7f29841f3f2d5cf40ddf927093eaa233ccd10ca142e8cf87192c48b03160c75f?t=1791471461995"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #ff9eb6">치하루</p>
+                    <p class="ccl_Utext">&#183;&#183;&#183;&#183;&#183;&#183;.<br>오빠 미워&#183;&#183;&#183;&#183;&#183;&#183;. (서럽다. 훌쩍인다.)<br>발언권 없는 나는 들어갈 테니까, 들어오기나 해&#183;&#183;&#183;&#183;&#183;&#183;.</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">(이렇게 오늘도 또 이겼다. 들어간다.)</p>
+                </div>
+            </div>
+            <div class="ccl_player p000">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/d7f3c9174762904c2fd1fa0ea0634a10b74c00d41353cffee81fa0a85c9b9f56?t=1791519994502"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #888888">▼</p>
+                    <p class="ccl_Utext">치하루의 걸음걸이를 보고 있자니 용케도 나왔구나, 싶을 정도로 비틀거리네요.<br>감기가 꽤나 독하게 든 모양입니다.<br>안색도 상당히 좋지 않고, 아까 이마에 손을 대보았을 때 열도 높았고...<br>걱정스런 마음에 보고 있으면 치하루는 침대로 돌아가 다시 눕네요.</p>
+                </div>
+            </div>
+            <div class="ccl_player p004">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/7f29841f3f2d5cf40ddf927093eaa233ccd10ca142e8cf87192c48b03160c75f?t=1791471461995"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #ff9eb6">치하루</p>
+                    <p class="ccl_Utext">&#183;&#183;&#183;근데 아무리 아파도 손님맞이는 해야 한댔는데&#183;&#183;&#183;.<br>목 마르면 냉장고에 있는 주스라도 꺼내 마셔&#183;&#183;&#183;.<br>과일도 아빠가 사둔 거 있을 건데, 그거도&#183;&#183;&#183;.</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">됐어. 그러다 쓰러지면 내가 코우카 씨랑 사키에게 뭐라고 해.<br>(내 집에 있는 것도 아니고.) 밥은 먹었어?</p>
+                </div>
+            </div>
+            <div class="ccl_player p004">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/7f29841f3f2d5cf40ddf927093eaa233ccd10ca142e8cf87192c48b03160c75f?t=1791471461995"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #ff9eb6">치하루</p>
+                    <p class="ccl_Utext">&#183;&#183;&#183;으음, 아니.<br>빈속에 약 먹긴 뭐한데, 밥 챙길 여력까진 없어서&#183;&#183;&#183;. (일단 일어나는 것부터 힘들다.)<br>그냥 누워서 기합으로 이겨내던 중&#183;&#183;&#183; 인데.</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">잘 하는 짓이다. (의료 80이 뭐?)<br>죽 있다고 그랬나. 잠깐 기다려 봐, 그거 데울 테니까. (부엌으로 향한다.)</p>
+                </div>
+            </div>
+            <div class="ccl_player p004">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/7f29841f3f2d5cf40ddf927093eaa233ccd10ca142e8cf87192c48b03160c75f?t=1791471461995"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #ff9eb6">치하루</p>
+                    <p class="ccl_Utext">(choice 1라운드 [불신,집착,의존증,식인 충동]) ＞ [불신,집착,의존증,식인<br>choice[1라운드:불신,집착,의존증,식인충동] (choice[1라운드:불신,집착,의존증,식인충동]) ＞ 1라운드:불신</p>
+                </div>
+            </div>
+            <div class="ccl_player p000">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/d7f3c9174762904c2fd1fa0ea0634a10b74c00d41353cffee81fa0a85c9b9f56?t=1791519994502"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #888888">▼</p>
+                    <p class="ccl_Utext">부엌으로 향하면 냉장고에는 최근 장을 봤던 듯 여러 재료들이 들어가 있어 치하루에게 무언가 만들어 줄 수도 있을 것 같네요.<br>간편하게는 코우카가 끓여둔 죽도 있고...<br>싱크대 옆 선반에는 새하얀 종이봉투가 놓여있습니다.<br>그리고, 당신의 옆에는 치하루가...</p>
+                </div>
+            </div>
+            <div class="ccl_player p004">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/7f29841f3f2d5cf40ddf927093eaa233ccd10ca142e8cf87192c48b03160c75f?t=1791471461995"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #ff9eb6">치하루</p>
+                    <p class="ccl_Utext">(그새 그냥 아픈 몸 이끌고 낑낑대며 나왔다.)</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">⋯⋯누워 있으라니까.<br>말 안 듣는 건 너나 나나 똑같아. (냄비에 죽 넣고 끓인다.)</p>
+                </div>
+            </div>
+            <div class="ccl_player p004">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/7f29841f3f2d5cf40ddf927093eaa233ccd10ca142e8cf87192c48b03160c75f?t=1791471461995"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #ff9eb6">치하루</p>
+                    <p class="ccl_Utext">혼자 있으려니까 외로워서&#183;&#183;&#183;&#183;&#183;&#183;.<br>그리고 보고 싶었는 걸&#183;&#183;&#183;&#183;&#183;&#183;. (주어 없다. 의자에 걸터 앉아선 구경한다.)</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">(흘긋. 괜히 이마에 손 한 번 더 얹어보고 냄비 쪽으로 몸 돌린다.) 새삼스럽네⋯.<br>아니면 내가 부엌이라도 태울까 봐? (농담조.)</p>
+                </div>
+            </div>
+            <div class="ccl_player p004">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/7f29841f3f2d5cf40ddf927093eaa233ccd10ca142e8cf87192c48b03160c75f?t=1791471461995"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #ff9eb6">치하루</p>
+                    <p class="ccl_Utext">(따끈따끈&#183;&#183;&#183;) 새삼스럽긴 뭐가 새삼스러워.<br>애당초 혼자 있으면 외롭도록 만든 게 누군데&#183;&#183;&#183;&#183;&#183;&#183;.<br>&#183;&#183;&#183;그리고 부엌 태울 걱정은 안 했거든!<br>나데시코면 했을지 몰라도&#183;&#183;&#183;!</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">(눈 감는다. 그 애는 확실히⋯⋯.)<br>그러면서 용케도 오지 말라고 했어. 이렇게 보고 싶어 할 거면서.<br>아프면 아프다고 말해. 마음껏 걱정할 자격조차 없으면 그게 애인이니?</p>
+                </div>
+            </div>
+            <div class="ccl_player p004">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/7f29841f3f2d5cf40ddf927093eaa233ccd10ca142e8cf87192c48b03160c75f?t=1791471461995"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #ff9eb6">치하루</p>
+                    <p class="ccl_Utext">(잉&#183;&#183;&#183; 괜스레 앓는 소리나 낸다.) 그치마안&#183;&#183;&#183;.<br>괜히 간병하러 왔다가 너까지 옮으면 어떡해&#183;&#183;&#183; 그건 죽기보다 싫은데&#183;&#183;&#183;.<br>보고 싶어도 그건 싫으니까 악착같이 정신 붙잡고 있던 거라고&#183;&#183;&#183;.<br>(턱 괸 상태로 빤히&#183;&#183;&#183;) &#183;&#183;&#183;근데, 그건 네가 할 말은 아니지 않아?<br>매번 다 낫고 나서야 아팠다는 소식이나 들려주고는&#183;&#183;&#183;.</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">누가 누굴 걱정한담. 내가 너보다는 강골이야, 하루. (그릇에 죽을 담고 절임 반찬도 정갈하게 놓는다.)<br>⋯⋯⋯.<br>⋯⋯그리고 그건 자주 있는 일도 아니니까?<br>일 년에 한두 번 정도는 그냥 눈감아줘⋯. (하후리 입단속을 잘 시켜야겠다고 다짐한다.)</p>
+                </div>
+            </div>
+            <div class="ccl_player p004">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/7f29841f3f2d5cf40ddf927093eaa233ccd10ca142e8cf87192c48b03160c75f?t=1791471461995"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #ff9eb6">치하루</p>
+                    <p class="ccl_Utext">나고 자라길 인간인 이상, 아무리 강골이어도 아프긴 하잖아&#183;&#183;&#183;. (입맛이 없긴 한데, 차려준 성의가 있다 보니 억지로 수저 들긴 한다.)<br>&#183;&#183;&#183;&#183;&#183;&#183;. (아니다, 정정한다. 잇따른 말에 들다 말고 멈췄다.)<br>&#183;&#183;&#183;&#183;&#183;&#183;말하겠다고 약속 안 하면 나 밥 안 먹어.<br>약속해! 얼른&#183;&#183;&#183;!</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">⋯⋯.<br>⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯.<br>⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯그래.<br>(맞은편 의자에 앉는다.) 빨리 낫고 말하지 그래.</p>
+                </div>
+            </div>
+            <div class="ccl_player p004">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/7f29841f3f2d5cf40ddf927093eaa233ccd10ca142e8cf87192c48b03160c75f?t=1791471461995"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #ff9eb6">치하루</p>
+                    <p class="ccl_Utext">&#183;&#183;&#183;&#183;&#183;&#183;.<br>&#183;&#183;&#183;&#183;&#183;&#183;&#183;&#183;&#183;&#183;&#183;&#183;.<br>(시무룩해져선 수저 까딱, 까딱&#183;&#183;&#183;) &#183;&#183;&#183;내가 간병하러 가는 거 싫어?<br>나 막, 도움 안 될 거 같고 그래&#183;&#183;&#183;? 오면 병 악화될 거 같고&#183;&#183;&#183;?<br>그래서 말 안하는 거지&#183;&#183;&#183;.</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">얘기가 왜 그렇게 된담. (숟가락 위에 절임 얹어준다.)<br>너랑 같은 거지⋯. 나도 걱정 끼치는 거 싫고, 너한테 옮을까 봐 전전긍긍하는 거 싫으니까.<br>그냥⋯⋯.<br>솔직하게 말하는 게 익숙하지 않아서 그래. 노력하고 있으니까.<br>그러니까 땅 파고 들어가지 말고 밥 먹어. (검지로 이마 꾹.)</p>
+                </div>
+            </div>
+            <div class="ccl_player p004">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/7f29841f3f2d5cf40ddf927093eaa233ccd10ca142e8cf87192c48b03160c75f?t=1791471461995"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #ff9eb6">치하루</p>
+                    <p class="ccl_Utext">저기, 나도 다른 사람들에 비해서 튼튼한 편이거든.<br>물론 너에 비하면 약골일진 몰라도&#183;&#183;&#183; 간병 한 번 했다고 아프다고 골골댈 정도의 허약한 상태는 아니라고. 이것도 나데시코면 모를까&#183;&#183;&#183;.<br>&#183;&#183;&#183;물론 이렇게 말해도 내 남자친구는 알아들은 체도 안 하겠지. (어휴.)<br>누구 덕분에 말하느라 힘 다 빼서 수저 들 힘도 없어, 먹여줘&#183;&#183;&#183;. (낑.)</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">⋯⋯. (할 말이 없다.)<br>(하지만 사랑하는 사람에게 어떠한 나쁜 일도 일어나지 않기를 바라는 것은 당연한 마음 아닌가⋯.)<br>(한숨 쉬고 숟가락 든다. 입가에 가져다 대었다.)<br>어리광이 늘었네, 너⋯. 별일이야.<br>(이렇게 될 거라고 몇 년 전의 나에게 말했으면 분명 코웃음을 쳤을 거다. 괜히 기분이 묘해진다.)</p>
+                </div>
+            </div>
+            <div class="ccl_player p004">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/7f29841f3f2d5cf40ddf927093eaa233ccd10ca142e8cf87192c48b03160c75f?t=1791471461995"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #ff9eb6">치하루</p>
+                    <p class="ccl_Utext">(나도 정확히 그 마음으로 너한테 오지 말라고 한 건데, 지금 네가 무시하고&#183;&#183;&#183;.)<br>(누가 보면 내가 덜 사랑하는 줄 알겠다. 와중에 내밀어진 건 조금씩 받아 먹었다.)<br>&#183;&#183;&#183;어리광 는 건 별로야?<br>그냥 누가 아플 때 간병해주는 건 처음이라&#183;&#183;&#183; 그런 거 같은데&#183;&#183;&#183;.<br>&#183;&#183;&#183;싫으면 자제할게.</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">아니, 좋아서.<br>답잖은 모습이라는 거, 좋잖아? 내가 너한테 그만한 상대라는 것 같고.<br>(비뚜름하게 턱 괸다.) 기분 좋네.<br>입맛 없어 보였는데, 그래도 생각보다 잘 받아먹는구나. ⋯나 안 왔으면 안 챙겼을 건 아니지?</p>
+                </div>
+            </div>
+            <div class="ccl_player p004">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/7f29841f3f2d5cf40ddf927093eaa233ccd10ca142e8cf87192c48b03160c75f?t=1791471461995"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #ff9eb6">치하루</p>
+                    <p class="ccl_Utext">&#183;&#183;&#183;그만한 상대가 맞으니까 답잖은 모습도 개의치 않고 보이는 거지.<br>늘 말했잖아. 살면서 너만큼 다른 사람을 또 사랑할 수 있을 것 같진 않다고&#183;&#183;&#183;. (간신히 삼켰다. 목이 영 텁텁하다&#183;&#183;&#183;)<br>그리고 입맛 없는 건 맞긴 한데, 차린 성의도 있고&#183;&#183;&#183; 약도 먹어야 하던 참이고&#183;&#183;&#183;.<br>(마지막 말은 대답 안 한다. 잠자코 침음한다.)<br>&#183;&#183;&#183;&#183;&#183;&#183;나 한 입 더 줘.</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">(대답을 안 하네?)<br>(눈썹 각도가 조금 달라진 웃는 얼굴로 한 입 더 먹여준다.) 치하루⋯⋯.<br>⋯⋯아니다. 오늘은 내가 왔고, 결과적으로 잘 챙겨 먹었고.<br>다음에도 아픈데 집에 아무도 없으면 불러.<br>도통 마음을 못 놓게 만드네.</p>
+                </div>
+            </div>
+            <div class="ccl_player p004">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/7f29841f3f2d5cf40ddf927093eaa233ccd10ca142e8cf87192c48b03160c75f?t=1791471461995"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #ff9eb6">치하루</p>
+                    <p class="ccl_Utext">&#183;&#183;&#183;아까도 말했지만 일어나는 것도 버거운 상태였으니까?<br>지금은 누가 와준 덕분에 기력을 조금 차린 격이고&#183;&#183;&#183;.<br>다음&#183;&#183;&#183;에는&#183;&#183;&#183;.<br>&#183;&#183;&#183;아빠 있어도 불러? (한 입 더 먹다 말고 본다.)</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">⋯⋯⋯.<br>아무도 없으면 부르라고 했어⋯⋯.</p>
+                </div>
+            </div>
+            <div class="ccl_player p004">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/7f29841f3f2d5cf40ddf927093eaa233ccd10ca142e8cf87192c48b03160c75f?t=1791471461995"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #ff9eb6">치하루</p>
+                    <p class="ccl_Utext">사람 있으면 부르지 마&#183;&#183;&#183;?</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">⋯⋯⋯⋯⋯.</p>
+                </div>
+            </div>
+            <div class="ccl_player p004">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/7f29841f3f2d5cf40ddf927093eaa233ccd10ca142e8cf87192c48b03160c75f?t=1791471461995"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #ff9eb6">치하루</p>
+                    <p class="ccl_Utext">보고 싶어도&#183;&#183;&#183;?</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">너 진짜. (살짝 흘겨본다.)</p>
+                </div>
+            </div>
+            <div class="ccl_player p004">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/7f29841f3f2d5cf40ddf927093eaa233ccd10ca142e8cf87192c48b03160c75f?t=1791471461995"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #ff9eb6">치하루</p>
+                    <p class="ccl_Utext">아니, 나는 진심으로 묻는 건데&#183;&#183;&#183;.</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">나 안 쫓겨난다고 해주면 갈게⋯.</p>
+                </div>
+            </div>
+            <div class="ccl_player p004">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/7f29841f3f2d5cf40ddf927093eaa233ccd10ca142e8cf87192c48b03160c75f?t=1791471461995"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #ff9eb6">치하루</p>
+                    <p class="ccl_Utext">안 쫓아낼 거 같은데, 저번에 아빠가 결&#183;&#183;&#183;&#183;&#183;&#183;. (잠깐 멈칫한다.)<br>&#183;&#183;&#183;&#183;&#183;&#183;. (입 닫는다.)<br>여튼 안 쫓아낼 걸&#183;&#183;&#183;.</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">결? (한 입 더 떠먹이다 말고 눈을 깜빡였다.)<br>(고개 갸웃.)</p>
+                </div>
+            </div>
+            <div class="ccl_player p004">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/7f29841f3f2d5cf40ddf927093eaa233ccd10ca142e8cf87192c48b03160c75f?t=1791471461995"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #ff9eb6">치하루</p>
+                    <p class="ccl_Utext">(받아먹다 말고 눈 데굴, 굴린다.)<br>결혼한다 해도 반대 안 하겠다고 선언 들어놔서&#183;&#183;&#183;&#183;&#183;&#183;. (갈수록 목소리가 기어 들어간다.)</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">⋯⋯.<br>⋯⋯.<br>(조금 고장났다. 작게 앓는 소리 낸다⋯.)<br>⋯⋯무릎 꿇을 각오까지는 했었는데, 그럴 필요는 없을 것 같아서⋯.<br>다행이라고 해야 하는지.</p>
+                </div>
+            </div>
+            <div class="ccl_player p004">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/7f29841f3f2d5cf40ddf927093eaa233ccd10ca142e8cf87192c48b03160c75f?t=1791471461995"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #ff9eb6">치하루</p>
+                    <p class="ccl_Utext">&#183;&#183;&#183;&#183;&#183;&#183;?<br>무릎 꿇을 각오는 대체 왜 한 건데&#183;&#183;&#183;&#183;&#183;&#183;?<br>보통 허락 받을 때 무릎도 막 꿇어&#183;&#183;&#183;? (난 네가 첫 연애고 첫사랑이라서 모른다.)</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">(치하루는 그 첫 연애와 첫사랑이 자신을 죽인 적 있는 남자라는 걸 기억할 필요가 있다⋯⋯.)<br>⋯⋯.<br>쑥맥. 역시 바보구나.<br>모르면 됐어.</p>
+                </div>
+            </div>
+            <div class="ccl_player p004">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/7f29841f3f2d5cf40ddf927093eaa233ccd10ca142e8cf87192c48b03160c75f?t=1791471461995"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #ff9eb6">치하루</p>
+                    <p class="ccl_Utext">(난 과거를 버리고 현재를 택한 사람이라 딱히 자각하고 싶진 않다.)<br>(그리고 자각한다고 콩깍지가 딱히 벗겨질 거 같지도 않다&#183;&#183;&#183;.) &#183;&#183;&#183;&#183;&#183;&#183;.<br>뭐야, 시시하게.<br>여튼, 저런 이유로 와도 딱히 상관은 안 쓰실 거고&#183;&#183;&#183;.<br>그보다 키츠네, 나 선반에 있는 약 좀 꺼내주면 안 돼? 머리 아파&#183;&#183;&#183;.</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">선반? 알았어.<br>(숟가락 내려놓고 선반에 놓여 있던 하얀 봉투 살펴본다.) 이건가⋯.</p>
+                </div>
+            </div>
+            <div class="ccl_player p000">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/d7f3c9174762904c2fd1fa0ea0634a10b74c00d41353cffee81fa0a85c9b9f56?t=1791519994502"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #888888">▼</p>
+                    <p class="ccl_Utext">종이봉투에 약국의 상표와 함께 오늘 날짜와, 아라키 아이카의 이름이 적혀있습니다.</p>
+                </div>
+            </div>
+            <div class="ccl_player p001">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/shared/6aac23e023e126d53e1adaa6cd13a030d1d2d57d1d3167f7a0201e19c3a5c999.png"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #f68ea7">▽</p>
+                    <p class="ccl_Utext">&lt;아이디어&gt; 판정</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">CC&lt;=80 지능 (1D100&lt;=80) 보너스, 페널티 주사위[0] ＞ 80 ＞ 80 ＞ 보통 성공</p>
+                </div>
+            </div>
+            <div class="ccl_player p000">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/d7f3c9174762904c2fd1fa0ea0634a10b74c00d41353cffee81fa0a85c9b9f56?t=1791519994502"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #888888">▼</p>
+                    <p class="ccl_Utext">근데, 이 약국 이름은 생전 처음 보네요.<br>근처에서 본 적 없는 약국 같은데, 타지라도 다녀온 건가?</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">(아픈 몸으로?)<br>하루, 근처에 이런 약국도 있었어?</p>
+                </div>
+            </div>
+            <div class="ccl_player p004">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/7f29841f3f2d5cf40ddf927093eaa233ccd10ca142e8cf87192c48b03160c75f?t=1791471461995"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #ff9eb6">치하루</p>
+                    <p class="ccl_Utext">아, 그거? 얼마 전에 새로 생긴 약국이 있길래, 그쪽으로 가 봤어.<br>근데 담당 선생님이 엄청&#183;&#183;&#183; 엄청&#183;&#183;&#183;.<br>엄청 잘생겼어서, 사람들이 막 줄을 설 정도로&#183;&#183;&#183;.<br>덕분에 다시는 안 갈 거 같아. 기다리다가 골병 들었어&#183;&#183;&#183;.</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">⋯⋯⋯⋯⋯.<br>(요스가의 얼굴이 떠올라서 잠깐 눈을 감았다.)<br>(봉투 뒤적여 약 꺼낸다.) 흐음⋯.<br>나보다 잘생겼니?</p>
+                </div>
+            </div>
+            <div class="ccl_player p004">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/7f29841f3f2d5cf40ddf927093eaa233ccd10ca142e8cf87192c48b03160c75f?t=1791471461995"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #ff9eb6">치하루</p>
+                    <p class="ccl_Utext">(외모 판정해 봐.)</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">CC&lt;=90 외모 (1D100&lt;=90) 보너스, 페널티 주사위[0] ＞ 73 ＞ 73 ＞ 보통 성공</p>
+                </div>
+            </div>
+            <div class="ccl_player p004">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/7f29841f3f2d5cf40ddf927093eaa233ccd10ca142e8cf87192c48b03160c75f?t=1791471461995"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #ff9eb6">치하루</p>
+                    <p class="ccl_Utext">CC&lt;=60 정신 (1D100&lt;=60) 보너스, 페널티 주사위[0] ＞ 83 ＞ 83 ＞ 실패<br>&#183;&#183;&#183;&#183;&#183;&#183;.<br>저기, 그건 나한테 물으면 안 되는&#183;&#183;&#183;.<br>내 기준 제일 잘생긴 사람은&#183;&#183;&#183;. (이쯤 하면 알아들어라.)</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">(^^.)<br>(만족했다. 물과 함께 약 갖다준다.)</p>
+                </div>
+            </div>
+            <div class="ccl_player p000">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/d7f3c9174762904c2fd1fa0ea0634a10b74c00d41353cffee81fa0a85c9b9f56?t=1791519994502"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #888888">▼</p>
+                    <p class="ccl_Utext">약 봉투 안에는 무색 투명한 액체가 든 유리병과 흰 색 카드, 반투명한 봉투에 포장된 가루약이 11봉지 들어있습니다.<br>봉지마다 다른 약인걸까요? 빨강, 주황, 노랑, 초록, 파랑, 남색, 감청, 보라, 연지, 검정, 하얀색의 가루들이 분류되어 있습니다. <br><br>각 봉투에는 아침, 점심, 저녁 등의 표기가 아닌 색의 이름들이 적혀있네요.<br>적어도 평범하게 약국에서 볼 수 있는 약은 아닌 것 같은데...</p>
+                </div>
+            </div>
+            <div class="ccl_player p006">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #f2a9ce">탐색 가능 구역</p>
+                    <p class="ccl_Utext">흰 색 카드, 유리병</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">⋯⋯⋯.<br>근데 너, 이상한 거 받아온 건 아니지⋯? (카드 살펴본다.)</p>
+                </div>
+            </div>
+            <div class="ccl_player p000">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/d7f3c9174762904c2fd1fa0ea0634a10b74c00d41353cffee81fa0a85c9b9f56?t=1791519994502"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #888888">▼</p>
+                    <p class="ccl_Utext">카드에는 [반드시 환자의 상태에 알맞게 약을 조합해 시럽에 섞어 사용해주세요. 약을 잘못 복용할 경우 부작용이 나타날 수 있습니다.] 라고 적혀있습니다.</p>
+                </div>
+            </div>
+            <div class="ccl_player p001">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/shared/6aac23e023e126d53e1adaa6cd13a030d1d2d57d1d3167f7a0201e19c3a5c999.png"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #f68ea7">▽</p>
+                    <p class="ccl_Utext">&lt;관찰력&gt; 판정</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">CC&lt;=80 관찰력 (1D100&lt;=80) 보너스, 페널티 주사위[0] ＞ 43 ＞ 43 ＞ 보통 성공</p>
+                </div>
+            </div>
+            <div class="ccl_player p000">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/d7f3c9174762904c2fd1fa0ea0634a10b74c00d41353cffee81fa0a85c9b9f56?t=1791519994502"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #888888">▼</p>
+                    <p class="ccl_Utext">쪽지의 뒷면 하단에 볼펜으로 날려 쓴 글씨를 확인할 수 있습니다.</p>
+                </div>
+            </div>
+            <div class="ccl_player p001">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/shared/6aac23e023e126d53e1adaa6cd13a030d1d2d57d1d3167f7a0201e19c3a5c999.png"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #f68ea7">▽</p>
+                    <p class="ccl_Utext">[▒▒▒▒▒▒+P▒▒▒▒▒]</p>
+                </div>
+            </div>
+            <div class="ccl_player p000">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/d7f3c9174762904c2fd1fa0ea0634a10b74c00d41353cffee81fa0a85c9b9f56?t=1791519994502"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #888888">▼</p>
+                    <p class="ccl_Utext">상당히 번져 있어 알기 어렵네요.</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">P⋯? (유리병도 확인한다.)</p>
+                </div>
+            </div>
+            <div class="ccl_player p000">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/d7f3c9174762904c2fd1fa0ea0634a10b74c00d41353cffee81fa0a85c9b9f56?t=1791519994502"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #888888">▼</p>
+                    <p class="ccl_Utext">무색 투명한 액체가 든 유리병에는 [시럽] 이라고 적힌 라벨이 붙어있습니다.<br>냄새를 맡아도 아무것도 맡을 수 없으며, 혀를 찍어 맛을 봐도 맹물처럼 느껴집니다.<br>아이용 시럽을 담을만한 사이즈의 작은 병이기 때문에 한 모금 정도의 양입니다.</p>
+                </div>
+            </div>
+            <div class="ccl_player p004">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/7f29841f3f2d5cf40ddf927093eaa233ccd10ca142e8cf87192c48b03160c75f?t=1791471461995"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #ff9eb6">치하루</p>
+                    <p class="ccl_Utext">이상한 거&#183;&#183;&#183;? (의아하다. 고개 기울인다.)</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">보통 감기약을 이렇게 처방해 주던가.<br>(⋯⋯.) 뭐 주면 되니?</p>
+                </div>
+            </div>
+            <div class="ccl_player p004">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/7f29841f3f2d5cf40ddf927093eaa233ccd10ca142e8cf87192c48b03160c75f?t=1791471461995"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #ff9eb6">치하루</p>
+                    <p class="ccl_Utext">&#183;&#183;&#183;어라, 그러게. 의사 선생님이 뭐 먹으라고 말씀은 해주셨던 거 같은데&#183;&#183;&#183;.<br>방에 소견서가 있던가&#183;&#183;&#183;?</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">바보. (오늘로 이 말만 세 번째다.)</p>
+                </div>
+            </div>
+            <div class="ccl_player p004">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/7f29841f3f2d5cf40ddf927093eaa233ccd10ca142e8cf87192c48b03160c75f?t=1791471461995"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #ff9eb6">치하루</p>
+                    <p class="ccl_Utext">&#183;&#183;&#183;여자친구 바보 만들면 기분 좋아? (ㅡㅁㅡ...)</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">조금? (^_^~.)<br>먼저 들어가 있어. 약이랑 유자차 가지고 갈 테니까.</p>
+                </div>
+            </div>
+            <div class="ccl_player p004">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/7f29841f3f2d5cf40ddf927093eaa233ccd10ca142e8cf87192c48b03160c75f?t=1791471461995"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #ff9eb6">치하루</p>
+                    <p class="ccl_Utext">schoice[2라운드:불신,집착,의존증,식인 충동] (choice[2라운드:불신,집착,의존증,식인 충동]) ＞ 식인 충동<br>&#183;&#183;&#183;&#183;&#183;&#183;. (뜨음.)<br>유자차는 또 언제 챙겼대&#183;&#183;&#183;. (일단 자리에서 일어난다. 휘청거리면서 용케 방에 들어갔다.)</p>
+                </div>
+            </div>
+            <div class="ccl_player p000">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/d7f3c9174762904c2fd1fa0ea0634a10b74c00d41353cffee81fa0a85c9b9f56?t=1791519994502"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #888888">▼</p>
+                    <p class="ccl_Utext">쟁반에 유자차와 약을 얹고서 치하루의 방으로 향하려던 때...<br>아까 들어오면서 현관 정리가 덜 됐었나?<br>신발이 다소 흐트러져 놓인 게 눈에 밟힙니다.</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">(고개 갸웃. 잠시 쟁반을 두고 정리하러 향한다.)</p>
+                </div>
+            </div>
+            <div class="ccl_player p001">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/shared/6aac23e023e126d53e1adaa6cd13a030d1d2d57d1d3167f7a0201e19c3a5c999.png"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #f68ea7">▽</p>
+                    <p class="ccl_Utext">&lt;관찰력&gt; 판정</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">CC&lt;=80 관찰력 (1D100&lt;=80) 보너스, 페널티 주사위[0] ＞ 30 ＞ 30 ＞ 어려운 성공</p>
+                </div>
+            </div>
+            <div class="ccl_player p000">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/d7f3c9174762904c2fd1fa0ea0634a10b74c00d41353cffee81fa0a85c9b9f56?t=1791519994502"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #888888">▼</p>
+                    <p class="ccl_Utext">구석에 떨어진 영수증 하나를 발견합니다.<br>보라색 잉크로 인쇄된 약국의 상표가 찍혀있는 영수증입니다.<br>절취선 아래 약국의 홍보 멘트와 함께 무언가가 적혀있습니다.</p>
+                </div>
+            </div>
+            <div class="ccl_player p011">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #FF80C0">속박의 주문</p>
+                    <p class="ccl_Utext">이 주문을 사용할 시, 마력 2와 1D6의 이성을 소비하여 상대를 일정 시간 움직이지 못하도록  할 수 있습니다. 이 주문을 사용하기 위해서는 한 라운드정도 대상과 조용히 이야기를 나눌 수 있어야 하며, 대화를 나눈 후 주문을 사용할 수 있습니다.</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">⋯⋯⋯.<br>(역시 평범한 약국은 아니지 않나⋯⋯?)<br>(혹시 모르니 바지 주머니에 집어넣고는 다시 방으로 향한다.)</p>
+                </div>
+            </div>
+            <div class="ccl_player p000">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/d7f3c9174762904c2fd1fa0ea0634a10b74c00d41353cffee81fa0a85c9b9f56?t=1791519994502"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #888888">▼</p>
+                    <p class="ccl_Utext">다시금 치하루의 방으로 향하면, 치하루는 멍하니 침대에 걸터 앉아 있습니다.<br>외에도 TV, 책상, 의자, 침대, 작은 책장, 노트북 등… 뭐가 많이 보이네요.</p>
+                </div>
+            </div>
+            <div class="ccl_player p006">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #f2a9ce">탐색 가능 구역</p>
+                    <p class="ccl_Utext">침대, 책상, 작은 책장, 노트북, TV</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">눕지도 않고 뭐 해. (치하루 곁, 침대로 다가간다.)</p>
+                </div>
+            </div>
+            <div class="ccl_player p004">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/7f29841f3f2d5cf40ddf927093eaa233ccd10ca142e8cf87192c48b03160c75f?t=1791471461995"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #ff9eb6">치하루</p>
+                    <p class="ccl_Utext">&#183;&#183;&#183;&#183;&#183;&#183;그냥, 기다린다고. (슴벅인다.)</p>
+                </div>
+            </div>
+            <div class="ccl_player p000">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/d7f3c9174762904c2fd1fa0ea0634a10b74c00d41353cffee81fa0a85c9b9f56?t=1791519994502"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #888888">▼</p>
+                    <p class="ccl_Utext">치하루는 그리 말하며 자신의 옆에 앉으라는 듯이 툭, 치네요.</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">(군말 없이 걸터앉는다.) 돌아갈 것도 아니고, 잠깐 신발만 정리한 건데 뭘.</p>
+                </div>
+            </div>
+            <div class="ccl_player p004">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/7f29841f3f2d5cf40ddf927093eaa233ccd10ca142e8cf87192c48b03160c75f?t=1791471461995"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #ff9eb6">치하루</p>
+                    <p class="ccl_Utext">(앉자마자 옆에 찹, 붙는다. 접촉 금지라고 한 것치고는 꽤나 뻔뻔한 낯짝으로&#183;&#183;&#183;)<br>그래도, 계속 보고 싶어서&#183;&#183;&#183;&#183;&#183;&#183;.</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">⋯⋯.<br>(손 뻗어 머리칼 샥샥.) 불과 몇 분 전에 옮는다고, 붙지 말라고 누가 그랬던 것 같은데⋯⋯.<br>누가 보면 분리 불안이라도 생긴 줄 알겠어.</p>
+                </div>
+            </div>
+            <div class="ccl_player p004">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/7f29841f3f2d5cf40ddf927093eaa233ccd10ca142e8cf87192c48b03160c75f?t=1791471461995"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #ff9eb6">치하루</p>
+                    <p class="ccl_Utext">(손길 받다 말고 느젓이 팔짱 낀다. 밀착해선 괜히 어깨에 볼 부빗거려본다.) 누가 안 옮는 바이러스라고 열심히 항변하셔서, 믿어보려고&#183;&#183;&#183;&#183;&#183;&#183;.<br>분리 불안은 모르겠는데, 아파서 그런가&#183;&#183;&#183;&#183;&#183;&#183;.<br>그냥 계속 붙어 있고 싶어서어&#183;&#183;&#183;&#183;&#183;&#183;.</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">⋯⋯. (새삼스러운가? 싶다가도⋯.)<br>(아파서 어리광이 늘었나. 굳이 제지하지 않고 손으로 눈가 덮어준다.) 아까보다 더 늘어진 것 같기도 하고.<br>열은 재봤어?</p>
+                </div>
+            </div>
+            <div class="ccl_player p004">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/7f29841f3f2d5cf40ddf927093eaa233ccd10ca142e8cf87192c48b03160c75f?t=1791471461995"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #ff9eb6">치하루</p>
+                    <p class="ccl_Utext">(스스로도 답지 않다는 자각 정도는 있긴 한데, 환자면 가끔 이래도 되지 않나&#183;&#183;&#183; 싶다.)<br>으응, 아직. 아침에 아빠가 손으로 재보시긴 했는데&#183;&#183;&#183;.</p>
+                </div>
+            </div>
+            <div class="ccl_player p001">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/shared/6aac23e023e126d53e1adaa6cd13a030d1d2d57d1d3167f7a0201e19c3a5c999.png"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #f68ea7">▽</p>
+                    <p class="ccl_Utext">&lt;관찰력&gt; 판정</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">CC&lt;=80 관찰력 (1D100&lt;=80) 보너스, 페널티 주사위[0] ＞ 77 ＞ 77 ＞ 보통 성공</p>
+                </div>
+            </div>
+            <div class="ccl_player p000">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/d7f3c9174762904c2fd1fa0ea0634a10b74c00d41353cffee81fa0a85c9b9f56?t=1791519994502"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #888888">▼</p>
+                    <p class="ccl_Utext">침대 끝에 아슬하게 낑겨있는 체온계가 있긴 합니다.<br>이걸로 치하루의 열을 재볼 수 있겠네요.</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">(손 뻗어 체온계 꺼낸다.) 흠⋯.<br>(마침 붙어 있는 김에 그대로 열 잰다.)</p>
+                </div>
+            </div>
+            <div class="ccl_player p004">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/7f29841f3f2d5cf40ddf927093eaa233ccd10ca142e8cf87192c48b03160c75f?t=1791471461995"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #ff9eb6">치하루</p>
+                    <p class="ccl_Utext">(따끈따끈하다.)</p>
+                </div>
+            </div>
+            <div class="ccl_player p000">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/d7f3c9174762904c2fd1fa0ea0634a10b74c00d41353cffee81fa0a85c9b9f56?t=1791519994502"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #888888">▼</p>
+                    <p class="ccl_Utext">체온계를 치하루의 귀에 대고 온도를 재면 38.5도가 뜹니다.</p>
+                </div>
+            </div>
+            <div class="ccl_player p001">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/shared/6aac23e023e126d53e1adaa6cd13a030d1d2d57d1d3167f7a0201e19c3a5c999.png"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #f68ea7">▽</p>
+                    <p class="ccl_Utext">&lt;의료&gt; 판정</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">(되겠냐고.)<br>CC&lt;=1 의료 (1D100&lt;=1) 보너스, 페널티 주사위[0] ＞ 34 ＞ 34 ＞ 실패</p>
+                </div>
+            </div>
+            <div class="ccl_player p000">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/d7f3c9174762904c2fd1fa0ea0634a10b74c00d41353cffee81fa0a85c9b9f56?t=1791519994502"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #888888">▼</p>
+                    <p class="ccl_Utext">평범한 열 감기인것 같습니다.<br>체온이 꽤 높은 것 같은데… 푹 쉬게 하는게 좋지 않을까요?</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">(검지로 이마 꾹꾹.) 누워 있어. 네 시야 닿는 곳에 있을 테니까.</p>
+                </div>
+            </div>
+            <div class="ccl_player p004">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/7f29841f3f2d5cf40ddf927093eaa233ccd10ca142e8cf87192c48b03160c75f?t=1791471461995"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #ff9eb6">치하루</p>
+                    <p class="ccl_Utext">schoice[3라운드:불신,집착,의존증,식인 충동] (choice[3라운드:불신,집착,의존증,식인 충동]) ＞ 식인 충동<br>(누르는 대로 밀려나는 것과 별개로 여전히 팔짱 낀 채다.) 싫어&#183;&#183;&#183;.<br>혼자 있으면 외롭단 말이야. 그리고 너랑 같이 있으면 묘하게 시원하고, 좋은 향도 나고&#183;&#183;&#183;.<br>몰라, 그러니까 계속 붙어있을래애&#183;&#183;&#183;.</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">⋯⋯⋯.<br>(병간호는 무슨, 재우는 것도 일이 되게 생겼다.)<br>(짧게 한숨 쉬었다. 어깨 끌어안고는 그대로 같이 눕는다.)<br>이럼 됐지. (향수를 바꾸진 않았는데.)</p>
+                </div>
+            </div>
+            <div class="ccl_player p004">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/7f29841f3f2d5cf40ddf927093eaa233ccd10ca142e8cf87192c48b03160c75f?t=1791471461995"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #ff9eb6">치하루</p>
+                    <p class="ccl_Utext">(어라&#183;&#183;&#183; 대뜸 안긴 채로 누운 꼴이 되었다.)<br>(근데 기분이 썩 나쁘진 않은 고로 이참에 허리 끌어안았다. 밀착해선 기분 좋답시고 실실대며 웃기나&#183;&#183;&#183;.)<br>응, 좋은 거 같아&#183;&#183;&#183; 그냥 종일 이러고 싶을 정도로&#183;&#183;&#183;.</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">(끙, 잠깐 뒤척인다. 다른 손으로는 뒤통수를 천천히 쓸었다.) 먹으라는 약은 안 먹고.<br>(가볍게 이마 맞댄다.) 정말 괜찮아? 어리광 부리는 건 상관 없지만⋯⋯.<br>(고열을 감안하고서도 상태가 조금 이상한 것 같은데.)</p>
+                </div>
+            </div>
+            <div class="ccl_player p004">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/7f29841f3f2d5cf40ddf927093eaa233ccd10ca142e8cf87192c48b03160c75f?t=1791471461995"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #ff9eb6">치하루</p>
+                    <p class="ccl_Utext">(품에 얼굴 묻은 채로 웃는 소리 나즉히 낸다. 기분 좋은 것 같다&#183;&#183;&#183;.) 이따 먹을게에&#183;&#183;&#183;.<br>어차피 소화도 조금 시켜야 하던 참이고, 잠깐 이러고 있는 건 괜찮잖아&#183;&#183;&#183;.<br>(그리곤 맞대어진 이마에 고갤 치켜 세운다. 끔뻑.) &#183;&#183;&#183;&#183;&#183;&#183;.<br>(대뜸 쪽, 소리 나게 뽀뽀하곤 다시 고개 집어 넣는다.) 이제 진짜 괜찮아&#183;&#183;&#183;.</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">(눈 깜빡.)<br>⋯⋯옮는다고 한사코 거부할 땐 언제고?<br>(머리카락 걷어내고는 눈가에 연신 입 맞춘다. 빨간 얼굴 더 빨개질 때까지⋯.)<br>괜찮아?</p>
+                </div>
+            </div>
+            <div class="ccl_player p004">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/7f29841f3f2d5cf40ddf927093eaa233ccd10ca142e8cf87192c48b03160c75f?t=1791471461995"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #ff9eb6">치하루</p>
+                    <p class="ccl_Utext">옮는다고 한사코 거부했는데도 왔으니까, 나도 철판 좀 깔아 보려고&#183;&#183;&#183;.<br>(마찬가지로 연신 깜빡이다 소리내어 웃는다. 부끄러운 와중에도 기분은 좋답시고 벌건 낯으로 꺄르륵&#183;&#183;&#183;) 간지럽대도&#183;&#183;&#183;!<br>&#183;&#183;&#183;아깐 조금 괜찮았는데 지금은 엄청 괜찮은 거 같아. (실실댄다.)</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">다행이네. (마지막으로 입가에 짧게 입 맞추고 떨어진다.)<br>말 안 듣고 찾아와서 좋지?<br>나밖에 없다고 해. 응?</p>
+                </div>
+            </div>
+            <div class="ccl_player p004">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/7f29841f3f2d5cf40ddf927093eaa233ccd10ca142e8cf87192c48b03160c75f?t=1791471461995"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #ff9eb6">치하루</p>
+                    <p class="ccl_Utext">(뒤늦게 내일 아프다고 하면 어쩌나&#183;&#183;&#183; 하는 걱정이 앞서긴 했다만, 지금은 딱히 개의치 않는다. 옮으면 내가 간병하러 가면 그만인 거고, 지금의 내가 기분이 상당히 좋은 고로&#183;&#183;&#183;)<br>응&#183;&#183;&#183; 찾아온다고 했을 땐 되게 당황스럽긴 했는데, 막상 오니까 좋은 거 같아.<br>그리고 애당초 난 너밖에 없었고&#183;&#183;&#183;&#183;&#183;&#183;. (안은 팔에 힘이 실린다.)<br>&#183;&#183;&#183;&#183;&#183;&#183;.<br>같이 살고 싶다&#183;&#183;&#183;&#183;&#183;&#183;. (일순 그리 중얼거렸다.)</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">왜 당황스러워. 보고 싶어서, 걱정돼서 가는 건데⋯.<br>응? (분명 들었음에도 되묻는다. 짧은 간극.)<br>(마찬가지로 안은 팔에 가볍게 힘을 주었다.) 그럴까.<br>네 매 순간을 내가 알 수 있다면 좋을 것 같은데. 아⋯⋯.<br>네가 말한 거야, 치하루. 나중에 맨정신으로 철회한대도 들은 체 않을 거니까⋯.</p>
+                </div>
+            </div>
+            <div class="ccl_player p004">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/7f29841f3f2d5cf40ddf927093eaa233ccd10ca142e8cf87192c48b03160c75f?t=1791471461995"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #ff9eb6">치하루</p>
+                    <p class="ccl_Utext">사랑하는 사람이 옮을지도 모르는 상황에서 누가 당황하지 않을 수 있겠어&#183;&#183;&#183; 내가 죽었다 깨어나지 않는 이상 이건 변치 않는 불문율일 테니, 불만 있으면 그걸 탓하고&#183;&#183;&#183;.<br>(간극엔 느릿하게 볼에다 입 맞추고 떨어진다.) 응.<br>맨정신으로 철회할 일도 없을 걸, 그때부터 쭉 바라던 일이라.<br>철회한다고 하거든 병원부터 데려가 봐, 그게 오히려 제정신이 아닌 것 같으니까&#183;&#183;&#183;.<br>(잇다 말고 잠깐 침음.) &#183;&#183;&#183;근데 이거 프러포즈는 아니다?</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">그래? 다행이네.<br>청혼할 일이 있거든 내가 하고 싶으니까.<br>(당신 곁에 있고 싶어, 당신과 같이 살고 싶어, 남은 생을 평생 함께 지새고 싶어⋯.) 미안하지만 이건 양보 못 하겠네.<br>(눈가 짧게 토닥이고는 몸 일으킨다.) 잠깐 있어 봐. 이제 정말 약 가져와야겠으니까.</p>
+                </div>
+            </div>
+            <div class="ccl_player p004">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/7f29841f3f2d5cf40ddf927093eaa233ccd10ca142e8cf87192c48b03160c75f?t=1791471461995"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #ff9eb6">치하루</p>
+                    <p class="ccl_Utext">&#183;&#183;&#183;농담 삼아 했던 말이 아니었어? 일전에도 비슷한 말을 들었던 것 같은데&#183;&#183;&#183;.<br>&#183;&#183;&#183;뭐어, 나야 상관 없지만.<br>(영원이라는 말이 얼마나 무거운 약속인지 알아. 의지만으로 미래를 보장할 순 없고, 아무리 간절히 바라도 뜻대로 되지 않는 일은 분명히 생기겠지만, 그럼에도 나는 당신과 함께라면 그 불확실한 미래까지 기꺼이 받아들이고 싶어&#183;&#183;&#183;.)<br>(당신과 함께 살고 싶은 것 같아. 오늘 하루의 끝에도, 그다음 날의 아침에도 당신이 있었으면 하는 것 같아, 나. 그런 상념과 함께 옷자락을 가볍게 붙들었다가 놓아준다.)<br>으응, 다녀와&#183;&#183;&#183;.</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">(시선이 잠시 교차한다. 그러자면 눈매를 접어 웃었다.)<br>(당신이 나를 필수불가결한 것으로 여길 때마다 그게 내 눈에 얼마나 사랑스럽게 비치는지, 당신은 평생 모를 것이다.)<br>(가벼운 걸음으로 책상 쪽으로 향한다.)</p>
+                </div>
+            </div>
+            <div class="ccl_player p000">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/d7f3c9174762904c2fd1fa0ea0634a10b74c00d41353cffee81fa0a85c9b9f56?t=1791519994502"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #888888">▼</p>
+                    <p class="ccl_Utext">먹다 남긴 이온음료와 흰 비닐봉투가 어질러져 있습니다.<br>흰 봉투 안에는 접힌 A4용지 두 장과 영수증 한 장, 에너지 드링크가 들어있습니다. <br></p>
+                </div>
+            </div>
+            <div class="ccl_player p006">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #f2a9ce">탐색 가능 구역</p>
+                    <p class="ccl_Utext">A4용지, 에너지 드링크</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">(봉투가 많네. 종이 펼쳐본다.)</p>
+                </div>
+            </div>
+            <div class="ccl_player p000">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/d7f3c9174762904c2fd1fa0ea0634a10b74c00d41353cffee81fa0a85c9b9f56?t=1791519994502"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #888888">▼</p>
+                    <p class="ccl_Utext">접힌 A4용지를 펼쳐보면 한 장의 진료 소견서와 한 장의 안내문임을 알 수 있습니다.</p>
+                </div>
+            </div>
+            <div class="ccl_player p001">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/shared/6aac23e023e126d53e1adaa6cd13a030d1d2d57d1d3167f7a0201e19c3a5c999.png"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #f68ea7">▽</p>
+                    <p class="ccl_Utext">&lt;교육&gt; 판정</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">CC&lt;=70 교육 (1D100&lt;=70) 보너스, 페널티 주사위[0] ＞ 83 ＞ 83 ＞ 실패</p>
+                </div>
+            </div>
+            <div class="ccl_player p000">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/d7f3c9174762904c2fd1fa0ea0634a10b74c00d41353cffee81fa0a85c9b9f56?t=1791519994502"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #888888">▼</p>
+                    <p class="ccl_Utext">의학 쪽에 전문적인 지식이 있는 건 아님에도 불구하고 상당히 엉터리로 쓰여있음을 깨닫습니다.<br>하단에는 필기체로 휘갈긴듯한 의사의 이름이 서명되어 있지만 어쩐지 읽을 수 없습니다.<br>가만히 보고 있자면 영문모를 두통까지 느껴지네요.<br>...애초에 글자가 맞긴 한 걸까요?</p>
+                </div>
+            </div>
+            <div class="ccl_player p001">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/shared/6aac23e023e126d53e1adaa6cd13a030d1d2d57d1d3167f7a0201e19c3a5c999.png"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #f68ea7">▽</p>
+                    <p class="ccl_Utext">이성 -1D2 감소.</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">1D2  (1D2) ＞ 2</p>
+                </div>
+            </div>
+            <div class="ccl_player system">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname">system</p>
+                    <p class="ccl_Utext">[ 키츠네 ] 이성 : 80 → 78</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">⋯⋯? (언짢은 기색으로 안내문도 읽어본다.)</p>
+                </div>
+            </div>
+            <div class="ccl_player p000">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/d7f3c9174762904c2fd1fa0ea0634a10b74c00d41353cffee81fa0a85c9b9f56?t=1791519994502"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #888888">▼</p>
+                    <p class="ccl_Utext">파스텔 톤의 [환절기 대비☆ 감기에 대처하는 간병인을 위한 6가지!] 라는 헤드라인이 보입니다.<br>동화 풍의 삽화도 첨부되어 있네요.</p>
+                </div>
+            </div>
+            <div class="ccl_player p012">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #FF80C0">감기에 대처하는 간병인을 위한 6가지!</p>
+                    <p class="ccl_Utext">1. 환자에게 관심을 기울여 주세요. <br>2. 수시로 열을 체크하거나 상태를 묻는 등 경과에도 주의를 기울입시다. <br>3. 체온계의 올바른 사용법을 준수해주세요. <br>4. 세 가지 이상의 약을 한번에 섭취하지 마세요.  <br>5. 37도 미만의 환자에게는 한색, 38도 근처의 환자에게는 중성색, 39도 이상의 환자에게는 난색 음식을 권합니다. <br>6. 무채색 음식은 모든 환자에게 좋습니다. 그러나 과하면 독이 됩니다. </p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">(약의 색이 전부 달랐던 걸 문득 떠올린다.)<br>⋯⋯치하루? 이 병원 다시 안 가는 게 좋겠네⋯.</p>
+                </div>
+            </div>
+            <div class="ccl_player p004">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/7f29841f3f2d5cf40ddf927093eaa233ccd10ca142e8cf87192c48b03160c75f?t=1791471461995"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #ff9eb6">치하루</p>
+                    <p class="ccl_Utext">&#183;&#183;&#183;응? 의사 선생님은 되게 친절하셨는데, 왜&#183;&#183;&#183;?</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">그런 게 있어. (침대 옆에 쟁반 놓아주고 책장 쪽으로 향한다.)</p>
+                </div>
+            </div>
+            <div class="ccl_player p000">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/d7f3c9174762904c2fd1fa0ea0634a10b74c00d41353cffee81fa0a85c9b9f56?t=1791519994502"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #888888">▼</p>
+                    <p class="ccl_Utext">치하루가 좋아하는 책도 꽂혀 있고, 사키와 찍은 사진이나 당신과 둘이서 찍은 사진을 담은 액자가 놓여 있습니다.</p>
+                </div>
+            </div>
+            <div class="ccl_player p001">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/shared/6aac23e023e126d53e1adaa6cd13a030d1d2d57d1d3167f7a0201e19c3a5c999.png"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #f68ea7">▽</p>
+                    <p class="ccl_Utext">&lt;관찰력 혹은 자료조사&gt; 판정</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">CC&lt;=80 관찰력 (1D100&lt;=80) 보너스, 페널티 주사위[0] ＞ 35 ＞ 35 ＞ 어려운 성공</p>
+                </div>
+            </div>
+            <div class="ccl_player p000">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/d7f3c9174762904c2fd1fa0ea0634a10b74c00d41353cffee81fa0a85c9b9f56?t=1791519994502"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #888888">▼</p>
+                    <p class="ccl_Utext">최근 꺼냈다가 집어넣은듯한 책 한권이 살짝 튀어나와 있음을 발견합니다.</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">(응? 꺼내서 넘겨본다.)</p>
+                </div>
+            </div>
+            <div class="ccl_player p000">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/d7f3c9174762904c2fd1fa0ea0634a10b74c00d41353cffee81fa0a85c9b9f56?t=1791519994502"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #888888">▼</p>
+                    <p class="ccl_Utext">책의 이름은 [색의 기원]으로, 책을 펼치면 책갈피가 꽂혀있는 페이지가 먼저 열립니다.<br>해당 부분에 밑줄이 그어져 있네요.</p>
+                </div>
+            </div>
+            <div class="ccl_player p013">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #FF80C0">색의 기원</p>
+                    <p class="ccl_Utext">검정 색은 모든 빛을 흡수하는 색으로 무거움, 두려움, 암흑, 공포, 죽음 등을 상징하며 죽음을 뜻하기도 한다. 흰 색은 모든 빛을 반사하는 색으로 순결, 순수함, 숭고함 등을 상징하며 심리적으로는 감정이나 사고를 정화해주고, 해방감을 준다.</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">치하루, 이런 걸 봤어?</p>
+                </div>
+            </div>
+            <div class="ccl_player p004">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/7f29841f3f2d5cf40ddf927093eaa233ccd10ca142e8cf87192c48b03160c75f?t=1791471461995"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #ff9eb6">치하루</p>
+                    <p class="ccl_Utext">응? (손에 들린 책 유심히 본다.)<br>아, 그거. 사키가 물어봐서 읽었어.<br>갑자기 들고 와선 궁금하다고 하길래&#183;&#183;&#183;.</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">사키도 여전하구나. (조용히 웃었다.)<br>(노트북 쪽으로 시선 돌린다. 켜져 있나?)</p>
+                </div>
+            </div>
+            <div class="ccl_player p000">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/d7f3c9174762904c2fd1fa0ea0634a10b74c00d41353cffee81fa0a85c9b9f56?t=1791519994502"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #888888">▼</p>
+                    <p class="ccl_Utext">방 구석 콘센트에 충전단자가 꽂혀있습니다.<br>열려있는 채로 화면보호기가 작동되고 있네요. 켜져 있는 것 같습니다.</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">(눈 깜빡.) 노트북 꺼둘게.</p>
+                </div>
+            </div>
+            <div class="ccl_player p004">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/7f29841f3f2d5cf40ddf927093eaa233ccd10ca142e8cf87192c48b03160c75f?t=1791471461995"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #ff9eb6">치하루</p>
+                    <p class="ccl_Utext">켜져 있었어&#183;&#183;&#183;? 깜빡했나&#183;&#183;&#183;.<br>응, 부탁 좀 할게.</p>
+                </div>
+            </div>
+            <div class="ccl_player p000">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/d7f3c9174762904c2fd1fa0ea0634a10b74c00d41353cffee81fa0a85c9b9f56?t=1791519994502"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #888888">▼</p>
+                    <p class="ccl_Utext">마우스를 건드리면 화면이 켜지고, 치하루가 끄는 것을 잊은 인터넷 창 하나가 보입니다.</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">(하기사⋯.)<br>(14번의 얼굴을 떠올린다. 색에 관심이 많을 법도 하니까⋯.)<br>(괜히 뒷맛이 씁쓸해지기 전에 인터넷 창도 노트북도 끈다. 다시 침대에 걸터앉아서 TV를 켰다.)</p>
+                </div>
+            </div>
+            <div class="ccl_player p004">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/7f29841f3f2d5cf40ddf927093eaa233ccd10ca142e8cf87192c48b03160c75f?t=1791471461995"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #ff9eb6">치하루</p>
+                    <p class="ccl_Utext">schoice[4단계:불신,집착,의존증,식인 충동] (choice[4단계:불신,집착,의존증,식인 충동]) ＞ 식인 충동</p>
+                </div>
+            </div>
+            <div class="ccl_player p000">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/d7f3c9174762904c2fd1fa0ea0634a10b74c00d41353cffee81fa0a85c9b9f56?t=1791519994502"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #888888">▼</p>
+                    <p class="ccl_Utext">TV를 틀자 프로그램이 나옵니다.</p>
+                </div>
+            </div>
+            <div class="ccl_player p001">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/shared/6aac23e023e126d53e1adaa6cd13a030d1d2d57d1d3167f7a0201e19c3a5c999.png"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #f68ea7">▽</p>
+                    <p class="ccl_Utext">&lt;행운&gt; 판정</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">CC&lt;=60 행운 (1D100&lt;=60) 보너스, 페널티 주사위[0] ＞ 5 ＞ 5 ＞ 극단적 성공</p>
+                </div>
+            </div>
+            <div class="ccl_player p000">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/d7f3c9174762904c2fd1fa0ea0634a10b74c00d41353cffee81fa0a85c9b9f56?t=1791519994502"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #888888">▼</p>
+                    <p class="ccl_Utext">의학 정보 프로그램이네요.</p>
+                </div>
+            </div>
+            <div class="ccl_player p003">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #888888">진행 패널</p>
+                    <p class="ccl_Utext">예, 안 그래도 최근 신종 감기 바이러스가 나타났다고 하던데요.<br>지금까지의 감기 바이러스와는 구조부터 다른 것이며, 그 어떤 사례로부터도 유사성을 찾을 수 없어 연구에 난항을 겪고 있다고 들었습니다.<br>전염성은 없으나, 적합한 치료법도 아직 발견하지 못했으며, 기존의 백신들도 효과가 없다고 합니다.<br>병에 걸리는 환자들에게마저 공통점이 없으니&#183;&#183;&#183; 마치 신이 장난이라도 친 것 같네요.</p>
+                </div>
+            </div>
+            <div class="ccl_player p000">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/d7f3c9174762904c2fd1fa0ea0634a10b74c00d41353cffee81fa0a85c9b9f56?t=1791519994502"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #888888">▼</p>
+                    <p class="ccl_Utext">함축하면 여러모로 연구에 난항을 겪는 중이라는 내용인 듯합니다.</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">(치하루 빤히 본다.)</p>
+                </div>
+            </div>
+            <div class="ccl_player p004">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/7f29841f3f2d5cf40ddf927093eaa233ccd10ca142e8cf87192c48b03160c75f?t=1791471461995"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #ff9eb6">치하루</p>
+                    <p class="ccl_Utext">(그럼 나도 빤히 본다.)<br>(물끄럼&#183;&#183;&#183; 보다 말고 문득,) 키츠네&#183;&#183;&#183;.<br>&#183;&#183;&#183;한 번만 물어봐도 돼?</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">⋯⋯응?<br>(눈 가늘게 뜬다.) 뭐를.</p>
+                </div>
+            </div>
+            <div class="ccl_player p004">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/7f29841f3f2d5cf40ddf927093eaa233ccd10ca142e8cf87192c48b03160c75f?t=1791471461995"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #ff9eb6">치하루</p>
+                    <p class="ccl_Utext">(오밀조밀하게 뜬 채로 관망한다.) 뭐든&#183;&#183;&#183;&#183;&#183;&#183;.<br>&#183;&#183;&#183;한 번만, 안 돼?</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">⋯⋯. (치하루 쪽으로 상체를 기울인다.)<br>그거면 돼?</p>
+                </div>
+            </div>
+            <div class="ccl_player p004">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/7f29841f3f2d5cf40ddf927093eaa233ccd10ca142e8cf87192c48b03160c75f?t=1791471461995"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #ff9eb6">치하루</p>
+                    <p class="ccl_Utext">&#183;&#183;&#183;&#183;&#183;&#183;진짜 내주는 거야? (기울어졌음에도 좀 더 옆으로 붙는다.)<br>&#183;&#183;&#183;기분 나쁘지 않아?</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">네가 뭘 하든 내가 기분 나쁘게 여길 일은 이제 없겠지만⋯.<br>(시선이 교차하면 그 대신 허리를 감싸안고서 길게 입을 맞춘다.)<br>(입 안에서 피 맛이 났다.) 너 지금 상태가 좀 이상한 것 같거든.<br>나중에 후회할 짓 말고 다시 생각해 봐. (이마 밀어 도로 눕힌다.)</p>
+                </div>
+            </div>
+            <div class="ccl_player p004">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/7f29841f3f2d5cf40ddf927093eaa233ccd10ca142e8cf87192c48b03160c75f?t=1791471461995"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #ff9eb6">치하루</p>
+                    <p class="ccl_Utext">(방금 전의 행위가 무색할 만큼 얌전히 누워선 느릿하게 깜빡인다.)<br>순간의 충동이 훗날 후회로 남을 것 같진 않은데&#183;&#183;&#183;. (그리곤 이불 속으로 몸을 조금 더 웅크렸다. 그 정도로 지금의 내가 꽤 간절하여.)<br>네가 그렇게까지 말하는 데에는 이유가 있겠거니, 싶으니까&#183;&#183;&#183;.<br>&#183;&#183;&#183;&#183;&#183;&#183;. (곁눈질 한 번.)<br>그러니 다음에 하지, 뭐어&#183;&#183;&#183;.</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">(침대에 걸터앉은 채 가만히 내려다본다.) 아니, 충동적으로 굴었다가 자책할 것 같거든. 내가 아는 넌 그래⋯.<br>그리고 난 그런 건 별로 보고 싶지 않아서.<br>⋯⋯말 잘 듣네, 착하지?<br>(바보가 아니라면 누구나 슬슬 이상함을 감지할 것이다. 봉투 뒤적여 색색의 가루들과 유리병을 꺼낸다.)</p>
+                </div>
+            </div>
+            <div class="ccl_player p004">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/7f29841f3f2d5cf40ddf927093eaa233ccd10ca142e8cf87192c48b03160c75f?t=1791471461995"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #ff9eb6">치하루</p>
+                    <p class="ccl_Utext">schoice[살인벽,자상벽] (choice[살인벽,자상벽]) ＞ 자상벽</p>
+                </div>
+            </div>
+            <div class="ccl_player p000">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/d7f3c9174762904c2fd1fa0ea0634a10b74c00d41353cffee81fa0a85c9b9f56?t=1791519994502"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #888888">▼</p>
+                    <p class="ccl_Utext">치하루를 등진 채 약을 조합하려던 그때,<br>뒤에서 바스락거리는 소리가 들려옵니다.<br>뒤늦게 돌아보니, 정신이 팔려 치하루가 바로 옆까지 온 줄도 몰랐습니다.<br>치하루의 얼굴에는 마치 인형처럼 어떤 표정도 없지만 뭔가를 재촉하려는 낌새도 보이지 않습니다.<br>조금은 진정한 걸까요?<br>가만히 치하루의 이마가 어깨에 닿습니다.<br>옷 너머로 아직 내리지 않은 높은 열이 전해집니다.<br>그리고, 치하루의 어깨 너머, 당신의 시야에 들어온 것은…<br>치하루의 손에 들린 작은 과도입니다.</p>
+                </div>
+            </div>
+            <div class="ccl_player p004">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/7f29841f3f2d5cf40ddf927093eaa233ccd10ca142e8cf87192c48b03160c75f?t=1791471461995"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #ff9eb6">치하루</p>
+                    <p class="ccl_Utext">으응, 네 말이 맞아&#183;&#183;&#183;.<br>충동적으로 굴었다간 예의 내가 그랬던 것처럼, 또 한 번 후회하고 말겠지&#183;&#183;&#183;.<br>&#183;&#183;&#183;&#183;&#183;&#183;. (잠시 느릿하게 감는다.)<br>(그리고 떴다.) 그러면 후회할 일이 없도록, 내가 죽으면 되는 거잖아&#183;&#183;&#183;?<br>이러면 열 기운 때문에 몸이 고생할 일도 없고&#183;&#183;&#183;&#183;&#183;&#183;.<br>공복감 때문에 키츠네, 너한테 무리한 부탁을 할 필요도 없을 거고&#183;&#183;&#183;&#183;&#183;&#183;.</p>
+                </div>
+            </div>
+            <div class="ccl_player p000">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/d7f3c9174762904c2fd1fa0ea0634a10b74c00d41353cffee81fa0a85c9b9f56?t=1791519994502"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #888888">▼</p>
+                    <p class="ccl_Utext">치하루는 일순 자신의 목덜미에 칼을 가져다 댑니다.</p>
+                </div>
+            </div>
+            <div class="ccl_player p004">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/7f29841f3f2d5cf40ddf927093eaa233ccd10ca142e8cf87192c48b03160c75f?t=1791471461995"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #ff9eb6">치하루</p>
+                    <p class="ccl_Utext">&#183;&#183;&#183;그치? 이게 맞지, 키츠네&#183;&#183;&#183;?</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">──!<br>그만둬! (손목 틀어쥔다.)<br>말 들어.</p>
+                </div>
+            </div>
+            <div class="ccl_player p004">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/7f29841f3f2d5cf40ddf927093eaa233ccd10ca142e8cf87192c48b03160c75f?t=1791471461995"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #ff9eb6">치하루</p>
+                    <p class="ccl_Utext">(아랑곳 않고 잡혀 있다. 뿌리치려고 한다면 할 수야 있긴 하다만&#183;&#183;&#183;.)<br>지금까지 말 잘 들었잖아.<br>아니야? (고개가 모로 기운다.)</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">(곁눈질로 손에 들린 과도를 본다. 짧은 간극 후⋯⋯.)<br>(그냥 다른 손으로 날을 쥐고 뺏어버린다.) 치하루⋯.<br>편해지고 싶어? 그래, 좋아. 편해지게 해줄게.<br>그러니까 얌전히 있어⋯⋯.<br>(그런 걸 두 번 보고 싶진 않다고 분명히 생각한 바 있다. 과도를 떨어뜨려 방 구석으로 밀어버린다.) ⋯⋯.</p>
+                </div>
+            </div>
+            <div class="ccl_player p004">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/7f29841f3f2d5cf40ddf927093eaa233ccd10ca142e8cf87192c48b03160c75f?t=1791471461995"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #ff9eb6">치하루</p>
+                    <p class="ccl_Utext">(날을 빼앗긴 손에는 아무것도 남아있지 않다. 그렇다면 의문 또한 해소되어야 마땅하지 않던가?) &#183;&#183;&#183;&#183;&#183;&#183;.<br>네 말대로 얌전히 있으면 정말 괜찮아지긴 할까&#183;&#183;&#183;&#183;&#183;&#183;.<br>충동에 휩쓸리지 않도록 스스로를 아무리 다잡아 봐도, 그럼에도 이성만으로 통제할 수 없는 것이 여즉 자리하고 있는데.<br>봐, 키츠네. 지금도 나는 전전긍긍하기 바빠.<br>이 상태로는 내가 언제 너를 공격할지, 언제 네게 돌이킬 수 없는 짓을 저지르고 말지 나조차 장담할 수 없어.<br>네가 아무리 괜찮다고 말해줘도, 내가 그 믿음에 보답할 수 있단 보장이 없단 소리야&#183;&#183;&#183;.<br>(미간이 희미하게 좁혀진다.) 그러니 돌려줄래?<br>불확실성을 줄이려면 가장 확실한 방법을 택하는 게 합리적이잖아.</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">(다만 나 역시 불안에 스스로를 파괴하던 시절이 있고, 그것은 불치병이라 호전될지언정 완치되지는 않는다.)<br>(얼굴에 열이 오르고 심장은 같은 주파수로 박동한다. 사랑 역시도 비슷한 부류의 유행성 전염병일지도 모른다.)<br>(나는 그것을 치유할 마음은 없고,) 그렇게는 못 하겠는데.<br>아, 언제부터 사랑이 합리성을 따지는 감정이었다고? 모순적이네.<br>너 자신을 못 믿겠으면, 널 믿는 날 믿어⋯ 치하루.<br>아무 생각도 하지 말고 나에게 의탁해.<br>(기억을 되짚어가며 약을 조합한다. 하얀색, 보라색, 그리고 투명한 액체. 눈 한 번 깜빡이지 않고서 치하루를 바라본다.)<br>입 벌려. 약 먹어야지.</p>
+                </div>
+            </div>
+            <div class="ccl_player p004">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/7f29841f3f2d5cf40ddf927093eaa233ccd10ca142e8cf87192c48b03160c75f?t=1791471461995"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #ff9eb6">치하루</p>
+                    <p class="ccl_Utext">(사랑에 합리성을 따지는 것만큼 우스운 일은 없다. 정확히 따지자면 비합리적인 행위는 이쪽이 맞겠거니와,)<br>(비합리적인 감정이 나를 향하는 것은 견딜 수 있을지언정, 당신을 해치고자 하는 것만큼은 도무지 묵과할 수 없다.)<br>(예나 지금이나 제 사랑의 본질은 같다.) 아&#183;&#183;&#183;&#183;&#183;&#183;.<br>타인을 사랑하고자 하는 전제에는 우선적으로 나를 사랑할 줄 아는 마음이 깔려야 하고, 나는 믿음 또한 이와 별반 다르지 않다고 생각을 하는데&#183;&#183;&#183;.<br>네가 나를 감당할 수 있다고 믿고자 한다면, 우선 내가 나를 믿어야 하는데&#183;&#183;&#183;.<br>말처럼 쉽지가 않네. 믿음을 끝까지 부정하는 건 가급적 유보하고 싶었는데, 그게 참 쉽지가 않아&#183;&#183;&#183;.<br>&#183;&#183;&#183;&#183;&#183;&#183;.<br>바보라는 말은 돌려줘야 할 것 같아. 편한 길을 두고 굳이 돌아가려는 네게 더할 나위 없이 어울리는 단어잖아, 그거.<br>(입 꾸욱, 닫는다. 요컨대 저항의 의미다.)</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">내가 언제는 안 그런 적이 있었나. 치하루, 나는 언제고 방황하지 않은 적이 없어⋯.<br>내 인생은 그날부로 극점을 잃었고, 한 차례 재구성되기 전까지 어디로 발을 내딛든 추락해 처박히는 결말밖에 없었는데.<br>내 폐쇄성을 부수고 나타난 건 너였고⋯⋯.<br>그래서 나더러 방향을 짚으라 하면 봄철 남서풍이 부는 쪽으로 고개를 돌릴 수밖에 없거든.<br>아, 더 간단하게 말할까.<br>네가 부정하면 그 순간 내 존재 의의는 사라져.<br>같이 죽을까?<br>나는 분명 다시 나를 용서할 수 없게 될 테니까⋯.<br>(아, 자기파괴적인 수단을 다시 쓰고 싶지는 않았는데. 엄지로 치하루의 입가를 쓸었다.)<br>⋯⋯그러니까 그게 싫으면 부정하지 마.<br>나도 이렇게까지는 하고 싶지 않아⋯.</p>
+                </div>
+            </div>
+            <div class="ccl_player p004">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/7f29841f3f2d5cf40ddf927093eaa233ccd10ca142e8cf87192c48b03160c75f?t=1791471461995"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #ff9eb6">치하루</p>
+                    <p class="ccl_Utext">(입가를 쓸어내리는 엄지에 시선을 내린다. 상대가 얼마나 방황해 왔는지, 어떤 상실을 기점으로 삶의 지표를 잃어버렸는지에 대해 누구보다 잘 아는 건 다름 아닌 나다.)<br>(그렇기에 나직이 중얼거리고 마는 거다. 당신의 존재 의의가 내게 달려 있다는 말에 쉬이 기뻐할 수 없다고. 내가 긍정할 수 있는 부류의 고백은 아니라고.)<br>사랑받는다는 사실은 더없이 벅차야 마땅할 텐데, 네 삶 전체가 내 긍정 하나에 달려 있다는 건 꽤나 두렵기 짝이 없네&#183;&#183;&#183;.<br>&#183;&#183;&#183;&#183;&#183;&#183;. (몇 번이고 감았다 뜬다. 숨을 내쉬었다.)<br>있잖아, 나는 네가 나를 사랑해 주었으면 했어.<br>나를 믿어 주었으면 했고, 내가 네 곁에 있는 것을 기뻐해 주었으면 했던 때가 있었어. 이건 지금도 다를 것 없는, 세기가 지나도 변치 않을 불문율일 테고.<br>내가 이 모든 전제를 깔 수 있었던 건 항상 나라는 존재보다 사랑이 우선이어서.<br>사랑하는 것에 매몰되다 못해 익사할 정도로 빠져든 치하루에게, 아라키 아이카에게 우선인 건 내가 아니라 너여서.<br>그렇기 때문에 네가 살아갈 이유가 나를 제외하고도 조금 더 많아졌으면 했는데, 내가 너를 부정하지 않는 것만이 네가 살아갈 이유가 되지 않길 바랬는데&#183;&#183;&#183;.<br>(여백을 채우는 건 공연히 헛웃는 소리 뿐이다.) 늘 너무하다, 너는&#183;&#183;&#183;&#183;&#183;&#183;.<br>이기지 못하리란 사실을 뻔히 알고 말을 뱉는 사람 같아, 참&#183;&#183;&#183;. (그래, 어찌 내가 당신을 밀어내겠는가.)<br>&#183;&#183;&#183;&#183;&#183;&#183;네가 죽는 건 보고 싶지 않은 것 같네. 사랑해서&#183;&#183;&#183;&#183;&#183;&#183;.<br>만일 네가 나를 따라 죽는다면, 나 또한 나를 용서할 수 없을 것 같으니까&#183;&#183;&#183;&#183;&#183;&#183;.<br>대신 네가 먹여줘. 그게 내 조건.<br>이 정도 욕심은 괜찮지?</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">⋯⋯. (웃는 낯으로 천천히 뺨을 쓸었다.)<br>실은 말이지, 네가 걱정하는 모든 건⋯ 나에게 닥칠지도 모르는 모든 불행은⋯.<br>네가 곁에 있으면 일어나지 않아.<br>네가 죽지 않으면 나는 무탈해.<br>아⋯ 상처 주고 싶진 않았는데, 미안해. 그런데 가끔 상냥하게 대하는 것만으로는 해결되지 않는 일도 있으니까⋯⋯.<br>진심은 아니야. 그런데, (재차 강조한다.) 네가 자꾸 그렇게 굴면 진심이 될 거니까.<br>사랑해. 그래서 나도 네가 죽는 건 보고 싶지 않아.<br>(으레 그렇듯이 나는 이런 논쟁에서 패배하지 않는다.)<br>(약을 삼키지 않고 머금은 채 입을 맞춘다. 목울대에 손을 얹은 채 제대로 삼키는 것까지 확인했다.)<br>⋯⋯⋯.<br>좀 낫지?</p>
+                </div>
+            </div>
+            <div class="ccl_player p004">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/7f29841f3f2d5cf40ddf927093eaa233ccd10ca142e8cf87192c48b03160c75f?t=1791471461995"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #ff9eb6">치하루</p>
+                    <p class="ccl_Utext">(치하루는 키츠네를 이길 수 없다. 내가 아무리 논리를 세워 당신을 밀어내려 한들, 당신은 그 논리의 맹점을 짚어 가장 깊숙한 곳에 숨겨 둔 것까지 끄집어내기 바쁜 이라.)<br>(아, 그렇다고 한들 원망하진 않는다. 제 고집까지 꺾어 가며 자신을 붙들어 두려 한단 사실은 때로 감당하지 못할 만큼 다정하게 다가오기도 하는 법이다.)<br>(으레 사랑이 그렇다. 때론 이토록 비합리적이고, 서로의 삶을 이토록 깊숙이 침범하고.)<br>(그리고 나는 그 사랑을 꺾을 생각이 없고. 맞춘 채로 넌지시 감았다.)</p>
+                </div>
+            </div>
+            <div class="ccl_player p000">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/d7f3c9174762904c2fd1fa0ea0634a10b74c00d41353cffee81fa0a85c9b9f56?t=1791519994502"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #888888">▼</p>
+                    <p class="ccl_Utext">치하루는 은은한 보라색이 감도는 시럽을 당신에 의해 마십니다.<br>그리고는 몇 번 숨을 몰아쉬고, 기침을 한 후…<br>이내 얌전해집니다.<br>바로 모든 열기운이 가신 것은 아닌지, 이마를 짚어보면 따듯한 열기가 느껴지지만 치하루는 한결 편해보이는 얼굴입니다.<br>조금 나은 기색일 때에 침대에 옮겨, 다시 이불을 덮어주는 게 낫지 않을까요?</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">(짧게 한숨 쉰다.)<br>(어깨까지 이불을 덮어주었다.) 그러게 진작 말 좀 들으라니까⋯.</p>
+                </div>
+            </div>
+            <div class="ccl_player p004">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/7f29841f3f2d5cf40ddf927093eaa233ccd10ca142e8cf87192c48b03160c75f?t=1791471461995"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #ff9eb6">치하루</p>
+                    <p class="ccl_Utext">(코끝까지 이불 끌어 올렸다.) &#183;&#183;&#183;&#183;&#183;&#183;.<br>때늦은 반항기라도 온 모양이지, 뭐어&#183;&#183;&#183;&#183;&#183;&#183;.</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">감기도 참 화려하게 든다. (여전히 침대에 걸터앉은 채 내려다보고 있다.)<br>눈 감을 때까진 곁에 있을 테니까, 좀 자 둬.</p>
+                </div>
+            </div>
+            <div class="ccl_player p004">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/7f29841f3f2d5cf40ddf927093eaa233ccd10ca142e8cf87192c48b03160c75f?t=1791471461995"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #ff9eb6">치하루</p>
+                    <p class="ccl_Utext">한 번 아프면 좀 심하게 아픈 편이긴 하잖아, 내가&#183;&#183;&#183;. (뜸, 잠깐 시선 마주친다.)<br>나 약 하나 더 줘.</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">응? (눈 깜빡.)</p>
+                </div>
+            </div>
+            <div class="ccl_player p004">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/7f29841f3f2d5cf40ddf927093eaa233ccd10ca142e8cf87192c48b03160c75f?t=1791471461995"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #ff9eb6">치하루</p>
+                    <p class="ccl_Utext">(이불 살짝 내린다. 제 입술 툭, 가리키고선.) 뽀뽀.<br>안 돼?</p>
+                </div>
+            </div>
+            <div class="ccl_player p005">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/1nhL01khOEe7tr8YjRlg5HppvGy2/files/1596af79160076e4d20c58b3c7f1fb73640b69ba7bb2ebea41202767e444f117?t=1791488340029"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #96424d">키츠네</p>
+                    <p class="ccl_Utext">흐─음.<br>(언제는 거절한 적이 있나. 허리 굽혀 입 맞추고 떨어진다.)</p>
+                </div>
+            </div>
+            <div class="ccl_player p004">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/7f29841f3f2d5cf40ddf927093eaa233ccd10ca142e8cf87192c48b03160c75f?t=1791471461995"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #ff9eb6">치하루</p>
+                    <p class="ccl_Utext">(만족스러운 듯이 웃기나&#183;&#183;&#183;.)</p>
+                </div>
+            </div>
+            <div class="ccl_player p000">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/users/n6VD6dIg95PXPfsB2MgJGpkdinw2/files/d7f3c9174762904c2fd1fa0ea0634a10b74c00d41353cffee81fa0a85c9b9f56?t=1791519994502"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #888888">▼</p>
+                    <p class="ccl_Utext">시간이 흐르면 치하루는 스르륵, 눈을 감고 잠에 빠집니다.<br>아마 이 상태로 치하루의 열은 조금씩 내려가… 멀지 않은 시간 내에 평소의 온기를 가진 상태로 돌아올 것임을, 쉽게 예상할 수 있습니다.<br>몸이 아프면 마음이 쉽게 약해진다는 말이 있던가요.<br>치하루에게 무슨 일이 일어났던 것인지 확실히는 알 수 없습니다.<br>그러나 끝까지 떠나지 않고 곁에서 자리를 지켜준 당신에게, 치하루는 분명 고마운 마음을 가지고 있겠죠.</p>
+                </div>
+            </div>
+            <div class="ccl_player p001">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"><img src="https://storage.ccfolia-cdn.net/shared/6aac23e023e126d53e1adaa6cd13a030d1d2d57d1d3167f7a0201e19c3a5c999.png"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #f68ea7">▽</p>
+                    <p class="ccl_Utext">악몽같은 열병에서 벗어난 치하루가 지금은 기분 좋은 꿈을 꾸고 있기를!</p>
+                </div>
+            </div>
+            <div class="ccl_player p009">
+                <div class="ccl_infoWrap">
+                    <div class="ccl_imgWrap"></div>
+                </div>
+                <div class="ccl_textWrap">
+                    <p class="ccl_Uname" style="color: #f2a9ce">ENDING 2: 남은 것은 당신의 온기</p>
+                    <p class="ccl_Utext">치하루, 키츠네, 생환</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
